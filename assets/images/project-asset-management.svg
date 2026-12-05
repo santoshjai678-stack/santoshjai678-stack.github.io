@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <defs>
+    <linearGradient id="amBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#030712"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" rx="16" fill="url(#amBg)"/>
+  <rect width="800" height="38" rx="16" fill="#0f172a" stroke="rgba(255,255,255,0.08)"/>
+  <circle cx="26" cy="19" r="5" fill="#ef4444"/>
+  <circle cx="44" cy="19" r="5" fill="#f59e0b"/>
+  <circle cx="62" cy="19" r="5" fill="#10b981"/>
+  <text x="90" y="24" fill="#94a3b8" font-family="monospace" font-size="12">github.com/santoshjai678-stack/asset_management // Quasar Asset Platform</text>
+
+  <rect x="32" y="64" width="356" height="164" rx="12" fill="rgba(30,41,59,0.72)" stroke="rgba(56,189,248,0.35)"/>
+  <text x="54" y="98" fill="#38bdf8" font-family="monospace" font-size="13" font-weight="bold">IT &amp; FINANCIAL ASSETS</text>
+  <text x="54" y="132" fill="#fff" font-family="sans-serif" font-size="20" font-weight="bold">Centralized Inventory</text>
+  <text x="54" y="164" fill="#cbd5e1" font-family="sans-serif" font-size="13">Manage IT hardware &amp; financial assets</text>
+  <text x="54" y="188" fill="#94a3b8" font-family="sans-serif" font-size="13">across teams, departments &amp; employees</text>
+
+  <rect x="412" y="64" width="356" height="164" rx="12" fill="rgba(30,41,59,0.72)" stroke="rgba(16,185,129,0.35)"/>
+  <text x="434" y="98" fill="#34d399" font-family="monospace" font-size="13" font-weight="bold">ALLOCATION &amp; LIFECYCLE</text>
+  <text x="434" y="132" fill="#fff" font-family="sans-serif" font-size="20" font-weight="bold">Assignment Tracking</text>
+  <text x="434" y="164" fill="#cbd5e1" font-family="sans-serif" font-size="13">Asset allocation, user profiles &amp; config</text>
+  <text x="434" y="188" fill="#94a3b8" font-family="sans-serif" font-size="13">integrated with MCP IT Support Agent</text>
+
+  <rect x="32" y="252" width="736" height="164" rx="14" fill="rgba(15,23,42,0.9)" stroke="rgba(255,255,255,0.08)"/>
+  <text x="56" y="288" fill="#e2e8f0" font-family="sans-serif" font-size="16" font-weight="bold">Enterprise Reporting &amp; Cloud Tooling</text>
+  <rect x="56" y="310" width="156" height="58" rx="8" fill="rgba(251,191,36,0.1)" stroke="rgba(251,191,36,0.3)"/>
+  <text x="72" y="344" fill="#fbbf24" font-family="monospace" font-size="13" font-weight="bold">Core PHP + AJAX</text>
+  <rect x="230" y="310" width="156" height="58" rx="8" fill="rgba(56,189,248,0.1)" stroke="rgba(56,189,248,0.3)"/>
+  <text x="246" y="344" fill="#38bdf8" font-family="monospace" font-size="13" font-weight="bold">AWS SDK PHP</text>
+  <rect x="404" y="310" width="156" height="58" rx="8" fill="rgba(168,85,247,0.1)" stroke="rgba(168,85,247,0.3)"/>
+  <text x="420" y="344" fill="#c084fc" font-family="monospace" font-size="13" font-weight="bold">DomPDF &amp; Excel</text>
+  <rect x="578" y="310" width="166" height="58" rx="8" fill="rgba(16,185,129,0.1)" stroke="rgba(16,185,129,0.3)"/>
+  <text x="594" y="344" fill="#34d399" font-family="monospace" font-size="13" font-weight="bold">PHPMailer Alerts</text>
+</svg>

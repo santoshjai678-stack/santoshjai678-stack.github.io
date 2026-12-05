@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <defs>
+    <linearGradient id="dBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#030712"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" rx="16" fill="url(#dBg)"/>
+  <rect width="800" height="38" rx="16" fill="#0f172a" stroke="rgba(255,255,255,0.08)"/>
+  <circle cx="26" cy="19" r="5" fill="#ef4444"/>
+  <circle cx="44" cy="19" r="5" fill="#f59e0b"/>
+  <circle cx="62" cy="19" r="5" fill="#10b981"/>
+  <text x="90" y="24" fill="#94a3b8" font-family="monospace" font-size="12">digifen.platform // Laravel 9.4 • React.js • WebSockets • JWT</text>
+
+  <!-- 3 Panels -->
+  <rect x="32" y="64" width="228" height="164" rx="12" fill="rgba(30,41,59,0.72)" stroke="rgba(56,189,248,0.3)"/>
+  <text x="52" y="96" fill="#38bdf8" font-family="monospace" font-size="13" font-weight="bold">ADMIN PANEL</text>
+  <text x="52" y="128" fill="#e2e8f0" font-family="sans-serif" font-size="14">Subscription Tiers</text>
+  <text x="52" y="154" fill="#94a3b8" font-family="sans-serif" font-size="12">RBAC &amp; Platform Ops</text>
+  <text x="52" y="196" fill="#34d399" font-family="monospace" font-size="12">● JWT Secured</text>
+
+  <rect x="286" y="64" width="228" height="164" rx="12" fill="rgba(30,41,59,0.72)" stroke="rgba(168,85,247,0.3)"/>
+  <text x="306" y="96" fill="#c084fc" font-family="monospace" font-size="13" font-weight="bold">RECRUITER PANEL</text>
+  <text x="306" y="128" fill="#e2e8f0" font-family="sans-serif" font-size="14">Job &amp; Service Posting</text>
+  <text x="306" y="154" fill="#94a3b8" font-family="sans-serif" font-size="12">Candidate Shortlisting</text>
+  <text x="306" y="196" fill="#38bdf8" font-family="monospace" font-size="12">● React.js UI</text>
+
+  <rect x="540" y="64" width="228" height="164" rx="12" fill="rgba(30,41,59,0.72)" stroke="rgba(16,185,129,0.3)"/>
+  <text x="560" y="96" fill="#34d399" font-family="monospace" font-size="13" font-weight="bold">CANDIDATE PANEL</text>
+  <text x="560" y="128" fill="#e2e8f0" font-family="sans-serif" font-size="14">Applications &amp; Profile</text>
+  <text x="560" y="154" fill="#94a3b8" font-family="sans-serif" font-size="12">Instant Job Alerts</text>
+  <text x="560" y="196" fill="#fbbf24" font-family="monospace" font-size="12">● REST APIs</text>
+
+  <!-- Live WebSocket Chat Preview -->
+  <rect x="32" y="252" width="736" height="164" rx="14" fill="rgba(15,23,42,0.9)" stroke="rgba(56,189,248,0.22)"/>
+  <text x="56" y="286" fill="#38bdf8" font-family="monospace" font-size="14" font-weight="bold">⚡ LARAVEL WEBSOCKET REAL-TIME CHAT ENGINE</text>
+  <rect x="56" y="304" width="420" height="38" rx="8" fill="rgba(56,189,248,0.12)" stroke="rgba(56,189,248,0.25)"/>
+  <text x="72" y="328" fill="#e2e8f0" font-family="sans-serif" font-size="13">Recruiter: Interview slot confirmed for tomorrow at 11:00 AM</text>
+  <rect x="324" y="354" width="420" height="38" rx="8" fill="rgba(16,185,129,0.12)" stroke="rgba(16,185,129,0.25)"/>
+  <text x="340" y="378" fill="#d1fae5" font-family="sans-serif" font-size="13">Candidate: Confirmed! Joining via Digifen WebSocket room.</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <defs>
+    <linearGradient id="tBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="50%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#030712"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" rx="16" fill="url(#tBg)"/>
+  <rect width="800" height="38" rx="16" fill="#0f172a" stroke="rgba(255,255,255,0.08)"/>
+  <circle cx="26" cy="19" r="5" fill="#ef4444"/>
+  <circle cx="44" cy="19" r="5" fill="#f59e0b"/>
+  <circle cx="62" cy="19" r="5" fill="#10b981"/>
+  <text x="90" y="24" fill="#94a3b8" font-family="monospace" font-size="12">trechto.crm-lms // 100,000+ Active Leads • OpenAI Audio Insights</text>
+
+  <!-- Left: CRM -->
+  <rect x="32" y="62" width="356" height="356" rx="14" fill="rgba(30,41,59,0.68)" stroke="rgba(56,189,248,0.28)"/>
+  <text x="54" y="96" fill="#38bdf8" font-family="monospace" font-size="14" font-weight="bold">CRM SYSTEM • RBAC</text>
+  <text x="54" y="134" fill="#fff" font-family="monospace" font-size="28" font-weight="bold">100,000+ Leads</text>
+  <rect x="54" y="158" width="312" height="44" rx="8" fill="rgba(15,23,42,0.8)" stroke="rgba(255,255,255,0.08)"/>
+  <text x="70" y="185" fill="#cbd5e1" font-family="sans-serif" font-size="13">Facebook Lead Ads API Auto-Capture</text>
+  <rect x="54" y="214" width="312" height="44" rx="8" fill="rgba(15,23,42,0.8)" stroke="rgba(255,255,255,0.08)"/>
+  <text x="70" y="241" fill="#cbd5e1" font-family="sans-serif" font-size="13">AWS S3 Call Recording Storage</text>
+  <rect x="54" y="270" width="312" height="44" rx="8" fill="rgba(168,85,247,0.14)" stroke="rgba(168,85,247,0.35)"/>
+  <text x="70" y="297" fill="#d8b4fe" font-family="sans-serif" font-size="13">OpenAI Audio Transcription &amp; Insights</text>
+  <rect x="54" y="326" width="312" height="44" rx="8" fill="rgba(16,185,129,0.12)" stroke="rgba(16,185,129,0.3)"/>
+  <text x="70" y="353" fill="#34d399" font-family="sans-serif" font-size="13">WhatsApp &amp; SMS Nurturing Workflows</text>
+
+  <!-- Right: LMS -->
+  <rect x="412" y="62" width="356" height="356" rx="14" fill="rgba(30,41,59,0.68)" stroke="rgba(16,185,129,0.28)"/>
+  <text x="434" y="96" fill="#34d399" font-family="monospace" font-size="14" font-weight="bold">LMS &amp; PLACEMENT SUITE</text>
+  <text x="434" y="134" fill="#fff" font-family="monospace" font-size="24" font-weight="bold">Exams to Placement</text>
+  <rect x="434" y="158" width="312" height="44" rx="8" fill="rgba(15,23,42,0.8)" stroke="rgba(255,255,255,0.08)"/>
+  <text x="450" y="185" fill="#cbd5e1" font-family="sans-serif" font-size="13">Online Exam Engine &amp; Auto-Scoring</text>
+  <rect x="434" y="214" width="312" height="44" rx="8" fill="rgba(15,23,42,0.8)" stroke="rgba(255,255,255,0.08)"/>
+  <text x="450" y="241" fill="#cbd5e1" font-family="sans-serif" font-size="13">Fee Management &amp; Auto Invoicing</text>
+  <rect x="434" y="270" width="312" height="44" rx="8" fill="rgba(56,189,248,0.12)" stroke="rgba(56,189,248,0.3)"/>
+  <text x="450" y="297" fill="#7dd3fc" font-family="sans-serif" font-size="13">Student Placement Lifecycle &amp; Tracking</text>
+  <rect x="434" y="326" width="312" height="44" rx="8" fill="rgba(251,191,36,0.1)" stroke="rgba(251,191,36,0.3)"/>
+  <text x="450" y="353" fill="#fde68a" font-family="sans-serif" font-size="13">HR Follow-Up &amp; Company Openings</text>
+</svg>

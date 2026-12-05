@@ -1,170 +1,1879 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Santosh Jaiswal — PHP Backend and Full-Stack Developer specializing in Laravel, CodeIgniter, REST APIs and scalable applications." />
-  <title>Santosh Jaiswal | PHP Backend & Full-Stack Developer</title>
-  <style>
-    :root {
-      --bg: #0b1120;
-      --surface: #111b2e;
-      --surface-2: #162238;
-      --text: #e8eef9;
-      --muted: #a8b5ca;
-      --line: rgba(174, 194, 224, .16);
-      --accent: #72a7ff;
-      --accent-2: #72e0c0;
-      --max: 1100px;
-    }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0; background: radial-gradient(circle at 80% 0%, #172b4c 0, transparent 35%), var(--bg);
-      color: var(--text); font: 16px/1.65 Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif;
-    }
-    a { color: var(--accent); text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    .wrap { width: min(calc(100% - 40px), var(--max)); margin: auto; }
-    header {
-      position: sticky; top: 0; z-index: 5; backdrop-filter: blur(16px);
-      background: rgba(11,17,32,.82); border-bottom: 1px solid var(--line);
-    }
-    nav { min-height: 68px; display:flex; align-items:center; justify-content:space-between; gap:20px; }
-    .brand { color: var(--text); font-weight: 800; letter-spacing: .2px; }
-    .navlinks { display:flex; flex-wrap:wrap; gap:20px; font-size: .92rem; }
-    .navlinks a { color: var(--muted); }
-    .hero { padding: 92px 0 70px; display:grid; grid-template-columns: 1.4fr .8fr; gap:44px; align-items:center; }
-    .eyebrow { color: var(--accent-2); font-weight:700; letter-spacing: .12em; text-transform:uppercase; font-size:.78rem; }
-    h1 { font-size: clamp(2.5rem, 6vw, 4.8rem); line-height:1.05; letter-spacing:-.055em; margin:16px 0 20px; }
-    .lead { color: var(--muted); font-size:1.12rem; max-width:690px; }
-    .actions { display:flex; gap:12px; flex-wrap:wrap; margin-top:28px; }
-    .btn { display:inline-flex; padding:11px 17px; border-radius:10px; border:1px solid var(--line); font-weight:700; }
-    .btn.primary { background:var(--accent); color:#081326; border-color:var(--accent); }
-    .profile-card { background:linear-gradient(145deg, rgba(114,167,255,.16), rgba(114,224,192,.07)); border:1px solid var(--line); border-radius:22px; padding:28px; }
-    .profile-mark { width:78px; height:78px; display:grid; place-items:center; border-radius:20px; background:var(--surface-2); color:var(--accent-2); font-size:1.7rem; font-weight:900; }
-    .profile-card h2 { margin:18px 0 5px; font-size:1.35rem; }
-    .profile-card p { color:var(--muted); margin:0; }
-    .quick { display:grid; grid-template-columns:repeat(2,1fr); gap:12px; margin-top:22px; }
-    .quick div { padding:13px; border:1px solid var(--line); border-radius:12px; background:rgba(10,17,31,.35); }
-    .quick strong { display:block; font-size:1.25rem; }
-    .quick span { color:var(--muted); font-size:.82rem; }
-    section { padding:55px 0; border-top:1px solid var(--line); }
-    .section-head { margin-bottom:26px; }
-    .section-head p { color:var(--muted); margin:4px 0 0; }
-    h2 { font-size:clamp(1.7rem,3vw,2.25rem); letter-spacing:-.03em; margin:0; }
-    h3 { margin:0 0 7px; }
-    .grid { display:grid; grid-template-columns:repeat(2,1fr); gap:16px; }
-    .card { background:var(--surface); border:1px solid var(--line); border-radius:16px; padding:22px; }
-    .card p { color:var(--muted); margin:7px 0 0; }
-    .tags { display:flex; flex-wrap:wrap; gap:8px; margin-top:15px; }
-    .tag { color:#cfe0ff; background:rgba(114,167,255,.10); border:1px solid rgba(114,167,255,.20); border-radius:999px; padding:4px 10px; font-size:.8rem; }
-    .timeline { display:grid; gap:14px; }
-    .job { display:grid; grid-template-columns:190px 1fr; gap:20px; }
-    .date { color:var(--accent-2); font-weight:700; font-size:.9rem; }
-    .job p, li { color:var(--muted); }
-    ul { padding-left:20px; margin:10px 0 0; }
-    .project-meta { color:var(--accent-2); font-size:.85rem; font-weight:700; }
-    .contact { display:flex; flex-wrap:wrap; gap:12px; margin-top:18px; }
-    footer { padding:28px 0 42px; color:var(--muted); font-size:.9rem; }
-    @media (max-width:760px) {
-      .hero { grid-template-columns:1fr; padding-top:60px; }
-      .grid { grid-template-columns:1fr; }
-      .job { grid-template-columns:1fr; gap:4px; }
-      .navlinks { gap:11px; font-size:.82rem; }
-      .wrap { width:min(calc(100% - 28px), var(--max)); }
-    }
-  </style>
-</head>
-<body>
-<header>
-  <nav class="wrap">
-    <a class="brand" href="#home">Santosh Jaiswal</a>
-    <div class="navlinks">
-      <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
-    </div>
-  </nav>
-</header>
 
-<main>
-  <div class="wrap hero" id="home">
-    <div>
-      <div class="eyebrow">PHP Backend & Full-Stack Developer</div>
-      <h1>Building reliable products, APIs & backend systems.</h1>
-      <p class="lead">I'm Santosh Jaiswal, a backend-focused Full-Stack Developer with approximately 5.7 years of professional experience building web applications, REST APIs, admin dashboards and service platforms using PHP technologies and modern JavaScript tools.</p>
-      <div class="actions">
-        <a class="btn primary" href="#projects">Explore projects</a>
-        <a class="btn" href="https://github.com/santoshjai678-stack" target="_blank" rel="noreferrer">GitHub profile ↗</a>
-        <a class="btn" href="https://www.linkedin.com/in/santosh-jaiswal-23512b185/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
-      </div>
-    </div>
-    <aside class="profile-card">
-      <div class="profile-mark">SJ</div>
-      <h2>Santosh Jaiswal</h2>
-      <p>Backend-focused Full-Stack Developer</p>
-      <div class="quick">
-        <div><strong>5.7+</strong><span>Years experience</span></div>
-        <div><strong>PHP</strong><span>Core specialization</span></div>
-        <div><strong>REST</strong><span>API development</span></div>
-        <div><strong>AI</strong><span>Currently learning</span></div>
-      </div>
-    </aside>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Santosh Jaiswal | Full-Stack PHP, Laravel &amp; Agentic AI Developer (5.7+ Yrs)</title>
+  <meta name="description"
+    content="Portfolio of Santosh Jaiswal - Full-Stack PHP, Laravel & Agentic AI Developer with 5.7+ years experience building scalable backends, MCP AI agents, Atlassian Rovo pipelines, Docker/AWS systems, and React.js apps.">
+  <meta name="keywords"
+    content="Santosh Jaiswal, PHP Backend Developer, Full-Stack Developer, Agentic AI, MCP, FastAPI, Python, Docker, AWS, Laravel, CodeIgniter, Symfony, React.js, Atlassian Rovo Agents">
+  <meta name="author" content="Santosh Jaiswal">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+  <!-- Ambient Background Lighting -->
+  <div class="bg-ambient" aria-hidden="true">
+    <div class="ambient-blob blob-1"></div>
+    <div class="ambient-blob blob-2"></div>
+    <div class="ambient-blob blob-3"></div>
   </div>
 
-  <section id="about"><div class="wrap">
-    <div class="section-head"><h2>About me</h2><p>A practical, backend-first approach to building production software.</p></div>
-    <div class="card">
-      <p>I specialize in PHP development with Laravel, CodeIgniter and Symfony, alongside experience with React.js and Node.js. My work includes role-based platforms, payment integrations, geolocation features, real-time functionality, reporting and database optimization.</p>
-      <p>I've contributed to CRM, LMS, POS, e-commerce, taxi, service-providing and event-management products. I'm also expanding my skills in Python, FastAPI, Generative AI, RAG and Agentic AI.</p>
-    </div>
-  </div></section>
+  <!-- Header / Navigation -->
+  <header class="header">
+    <div class="container">
+      <nav class="nav-bar">
+        <a href="#hero" class="logo" id="brandLogo">
+          <img src="assets/images/santosh-avatar.png" alt="Santosh Jaiswal Avatar" class="logo-avatar">
+          <span>Santosh Jaiswal</span>
+        </a>
 
-  <section id="skills"><div class="wrap">
-    <div class="section-head"><h2>Technical skills</h2><p>Technologies and tools used across my development work.</p></div>
-    <div class="grid">
-      <div class="card"><h3>Backend & languages</h3><div class="tags"><span class="tag">PHP</span><span class="tag">Laravel</span><span class="tag">CodeIgniter 3</span><span class="tag">Symfony</span><span class="tag">Node.js</span><span class="tag">Express.js</span><span class="tag">JavaScript</span><span class="tag">Python</span></div></div>
-      <div class="card"><h3>Frontend</h3><div class="tags"><span class="tag">React.js</span><span class="tag">HTML5</span><span class="tag">CSS3</span></div></div>
-      <div class="card"><h3>Databases</h3><div class="tags"><span class="tag">MySQL</span><span class="tag">MongoDB</span><span class="tag">PostgreSQL</span></div></div>
-      <div class="card"><h3>APIs & integrations</h3><div class="tags"><span class="tag">REST APIs</span><span class="tag">JWT</span><span class="tag">Laravel Passport</span><span class="tag">Stripe</span><span class="tag">Firebase</span><span class="tag">Twilio</span><span class="tag">Google Maps API</span><span class="tag">WhatsApp API</span></div></div>
-      <div class="card"><h3>Tools & infrastructure</h3><div class="tags"><span class="tag">Git</span><span class="tag">Composer</span><span class="tag">AWS S3</span><span class="tag">Cron Jobs</span><span class="tag">WebSockets</span></div></div>
-      <div class="card"><h3>Currently learning</h3><div class="tags"><span class="tag">FastAPI</span><span class="tag">LLM integration</span><span class="tag">RAG</span><span class="tag">LangChain</span><span class="tag">LangGraph</span><span class="tag">Agentic AI</span></div></div>
-    </div>
-  </div></section>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#certifications" class="nav-link">Certifications</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
 
-  <section id="experience"><div class="wrap">
-    <div class="section-head"><h2>Professional experience</h2><p>Selected roles from my professional journey.</p></div>
-    <div class="timeline">
-      <article class="card job"><div class="date">Dec 2025 – Present</div><div><h3>Software Engineer · Quasar Digital Solutions Pvt. Ltd.</h3><p>Building backend modules and admin dashboards using Laravel, CodeIgniter and Core PHP. Worked on subscription functionality with recurring Stripe billing and reporting modules.</p></div></article>
-      <article class="card job"><div class="date">Jun 2022 – Oct 2025</div><div><h3>Associate Application Developer · EncureIT Systems Pvt. Ltd.</h3><p>Developed and maintained Laravel and CodeIgniter applications, REST APIs, authentication, role-based panels and third-party integrations. Worked on service and taxi platforms, scheduled tasks and reporting.</p></div></article>
-      <article class="card job"><div class="date">Jan 2021 – Jun 2022</div><div><h3>Junior PHP Developer · Infocentroid Software Solution</h3><p>Developed backend modules and admin dashboards, contributed to e-commerce and POS features, and led a five-member team on selected projects.</p></div></article>
+        <div style="display: flex; align-items: center; gap: 0.75rem;">
+          <a href="#contact" class="nav-btn">Hire Me</a>
+          <button class="nav-toggle" id="navToggle" aria-label="Toggle Navigation Menu">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </nav>
     </div>
-  </div></section>
+  </header>
 
-  <section id="projects"><div class="wrap">
-    <div class="section-head"><h2>Selected projects</h2><p>A selection of platforms and modules I've contributed to.</p></div>
-    <div class="grid">
-      <article class="card"><div class="project-meta">Service platform · Lead Developer</div><h3>MappCall</h3><p>Production CodeIgniter platform with 57,000 active users, covering product and service management, inquiries, e-commerce and job workflows.</p><div class="tags"><span class="tag">CodeIgniter 3</span><span class="tag">MySQL</span><span class="tag">REST APIs</span><span class="tag">Integrations</span></div></article>
-      <article class="card"><div class="project-meta">CRM & LMS · Backend Developer</div><h3>Trechto</h3><p>CRM and learning platform with role-based dashboards, lead management, Facebook Lead Ads integration, online examinations, fee management and placement workflows.</p><div class="tags"><span class="tag">CodeIgniter 3</span><span class="tag">REST APIs</span><span class="tag">AWS S3</span></div></article>
-      <article class="card"><div class="project-meta">Child activity platform · Teammate Developer</div><h3>HappyFeet</h3><p>Developed backend modules and reporting for attendance, gear management, payment transactions and subscription analytics; integrated recurring Stripe subscriptions.</p><div class="tags"><span class="tag">Core PHP</span><span class="tag">MySQL</span><span class="tag">Stripe</span></div></article>
-      <article class="card"><div class="project-meta">Service & job platform · Lead Developer</div><h3>Digifen</h3><p>Built admin, recruiter and candidate panels with subscription tiers, real-time chat and secure APIs.</p><div class="tags"><span class="tag">Laravel</span><span class="tag">React.js</span><span class="tag">WebSockets</span><span class="tag">JWT</span></div></article>
-      <article class="card"><div class="project-meta">POS system · Backend Developer</div><h3>Farm Hygiene</h3><p>Developed admin panel, product management, POS billing, inventory synchronization and compliance reporting for a POS-mobile system.</p><div class="tags"><span class="tag">Laravel 12</span><span class="tag">REST APIs</span></div></article>
-      <article class="card"><div class="project-meta">Event management · Backend Developer</div><h3>Comeet</h3><p>Developed admin interfaces and APIs supporting ticketing, venue mapping, SMS and Google Sign-In integrations.</p><div class="tags"><span class="tag">Laravel 11</span><span class="tag">Google Maps</span><span class="tag">Twilio</span></div></article>
-    </div>
-  </div></section>
+  <!-- Hero Section -->
+  <section class="hero-section" id="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <div class="hero-profile-pill">
+            <img src="assets/images/santosh-avatar.png" alt="Santosh Jaiswal" class="hero-profile-avatar">
+            <div class="hero-profile-meta">
+              <div class="hero-profile-status">
+                <span class="pulse-dot" style="width: 7px; height: 7px;"></span>
+                <span>Open to Backend, Full-Stack &amp; AI Engineering Roles</span>
+              </div>
+              <span class="hero-profile-sub">5.7+ Years PHP, Laravel, FastAPI &amp; Agentic AI Builder</span>
+            </div>
+          </div>
 
-  <section id="contact"><div class="wrap">
-    <div class="section-head"><h2>Let's connect</h2><p>For professional conversations and collaboration.</p></div>
-    <div class="card">
-      <p>Feel free to connect through GitHub or LinkedIn.</p>
-      <div class="contact">
-        <a class="btn primary" href="https://github.com/santoshjai678-stack" target="_blank" rel="noreferrer">GitHub ↗</a>
-        <a class="btn" href="https://www.linkedin.com/in/santosh-jaiswal-23512b185/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
-        <a class="btn" href="mailto:santosh.jai678@gmail.com">Email ↗</a>
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Santosh Jaiswal</span>
+          </h1>
+
+          <div class="hero-role">
+            <span class="hero-role-prefix">I'm a&nbsp;</span>
+            <span class="gradient-text" id="typewriterText">PHP Backend &amp; Full-Stack Developer</span>
+            <span class="typewriter-cursor" aria-hidden="true"></span>
+          </div>
+
+          <p class="hero-desc">
+            Backend-focused Full-Stack &amp; Agentic AI Developer with <strong>5.7+ years of experience</strong>.
+            Building high-scale backends in <strong>PHP (Laravel 8–13, CodeIgniter 3, Symfony 5.4)</strong> &amp;
+            <strong>React.js / Node.js</strong>, alongside production <strong>Python / FastAPI AI agents</strong>,
+            <strong>MCP integrations</strong>, <strong>Atlassian Rovo automation</strong>, and containerized
+            <strong>Docker &amp; AWS</strong> deployments.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary" id="heroViewProjectsBtn">
+              <span>View My Work</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="assets/docs/Santosh_Jaiswal_Ats_Resume_sep_2026.pdf" download="Santosh_Jaiswal_Resume.pdf"
+              target="_blank" class="btn btn-outline-cyan" id="heroDownloadResumeBtn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>Download Resume</span>
+            </a>
+            <a href="https://github.com/santoshjai678-stack" target="_blank" rel="noopener noreferrer"
+              class="btn btn-secondary" id="heroGitHubBtn">
+              <span>GitHub Profile ↗</span>
+            </a>
+          </div>
+
+          <!-- Hero Floating Tech Tags Cloud -->
+          <div class="hero-tags-cloud">
+            <span class="tech-tag-pill">🐘 PHP &amp; Laravel (8–13)</span>
+            <span class="tech-tag-pill">🤖 Python, FastAPI &amp; MCP</span>
+            <span class="tech-tag-pill">🛠️ Atlassian Rovo Agents</span>
+            <span class="tech-tag-pill">⚛️ React.js &amp; Node.js</span>
+            <span class="tech-tag-pill">💳 Stripe &amp; Webhooks</span>
+            <span class="tech-tag-pill">🐳 Docker &amp; AWS</span>
+          </div>
+
+          <!-- Quick Info Pills -->
+          <div class="quick-info-bar">
+            <div class="info-pill">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <span>Bhopal, Madhya Pradesh, India</span>
+            </div>
+            <div class="info-pill">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                </path>
+              </svg>
+              <span>+91 80858 09137</span>
+            </div>
+            <div class="info-pill status-badge-available">
+              <span class="pulse-dot" style="width: 6px; height: 6px;"></span>
+              <span>Production Ready</span>
+            </div>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <h3>5.7+</h3>
+              <p>Years Experience</p>
+            </div>
+            <div class="stat-item">
+              <h3>17+</h3>
+              <p>Production Projects</p>
+            </div>
+            <div class="stat-item">
+              <h3>57K+</h3>
+              <p>Active Platform Users</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Terminal Preview (Interactive Multi-Tab System IDE) -->
+        <div class="hero-code-wrapper">
+          <div class="terminal-window">
+            <div class="terminal-header">
+              <div class="terminal-dots">
+                <span class="dot-red"></span>
+                <span class="dot-yellow"></span>
+                <span class="dot-green"></span>
+              </div>
+              <div class="terminal-tabs">
+                <button class="terminal-tab active" data-tab="php">
+                  <span>🐘</span>
+                  <span>SantoshJaiswal.php</span>
+                </button>
+                <button class="terminal-tab" data-tab="python">
+                  <span>🤖</span>
+                  <span>AssetSupportAgent.py</span>
+                </button>
+                <button class="terminal-tab" data-tab="telemetry">
+                  <span>⚡</span>
+                  <span>Telemetry.json</span>
+                </button>
+              </div>
+              <button class="terminal-copy-btn" id="terminalCopyBtn" title="Copy code to clipboard">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2 2v1"></path>
+                </svg>
+                <span>Copy</span>
+              </button>
+            </div>
+
+            <div class="terminal-body">
+              <!-- Pane 1: PHP 8 Class -->
+              <div class="terminal-pane active" id="pane-php">
+                <p><span class="php-tag">&lt;?php</span></p>
+                <br>
+                <p><span class="php-keyword">declare</span>(strict_types=1);</p>
+                <br>
+                <p><span class="php-keyword">namespace</span> App\Developer;</p>
+                <br>
+                <p><span class="php-keyword">final readonly class</span> <span class="php-class">SantoshJaiswal</span> {
+                </p>
+                <p>&nbsp;&nbsp;<span class="php-keyword">public function</span> <span
+                    class="php-class">__construct</span>(</p>
+                <p>&nbsp;&nbsp;&nbsp;&nbsp;<span class="php-keyword">public string</span> <span
+                    class="php-variable">$name</span> = <span class="php-string">'Santosh Jaiswal'</span>,</p>
+                <p>&nbsp;&nbsp;&nbsp;&nbsp;<span class="php-keyword">public string</span> <span
+                    class="php-variable">$location</span> = <span class="php-string">'Bhopal, Madhya Pradesh,
+                    India'</span>,</p>
+                <p>&nbsp;&nbsp;&nbsp;&nbsp;<span class="php-keyword">public float</span> <span
+                    class="php-variable">$experience</span> = <span class="php-string">5.7</span>,</p>
+                <p>&nbsp;&nbsp;&nbsp;&nbsp;<span class="php-keyword">public string</span> <span
+                    class="php-variable">$github</span> = <span class="php-string">'santoshjai678-stack'</span>,</p>
+                <p>&nbsp;&nbsp;&nbsp;&nbsp;<span class="php-keyword">public array</span> <span
+                    class="php-variable">$coreStack</span> = [</p>
+                <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="php-string">'Laravel (8–13), CodeIgniter 3 & Symfony
+                    5.4'</span>,</p>
+                <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="php-string">'Python, FastAPI, MCP & Atlassian Rovo
+                    AI'</span>,</p>
+                <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="php-string">'React.js, Node.js, Stripe &
+                    WebSockets'</span>,</p>
+                <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="php-string">'MySQL, PostgreSQL, Docker &
+                    AWS'</span>,</p>
+                <p>&nbsp;&nbsp;&nbsp;&nbsp;]</p>
+                <p>&nbsp;&nbsp;) {}</p>
+                <br>
+                <p>&nbsp;&nbsp;<span class="php-keyword">public function</span> <span
+                    class="php-class">buildScalableSystems</span>(): <span class="php-keyword">string</span> {</p>
+                <p>&nbsp;&nbsp;&nbsp;&nbsp;<span class="php-keyword">return</span> <span class="php-string">'Shipping
+                    resilient APIs, multi-tenant SaaS & AI automation.'</span>;</p>
+                <p>&nbsp;&nbsp;}</p>
+                <p>}</p>
+              </div>
+
+              <!-- Pane 2: Python Asset IT Support Agent -->
+              <div class="terminal-pane" id="pane-python">
+                <p><span class="php-comment"># Asset IT Support Agent — Lead Developer</span></p>
+                <p><span class="php-keyword">from</span> fastapi <span class="php-keyword">import</span> FastAPI</p>
+                <p><span class="php-keyword">from</span> mcp_client <span class="php-keyword">import</span>
+                  AssetManagementMCP</p>
+                <br>
+                <p><span class="php-keyword">class</span> <span class="php-class">AssetSupportAgent</span>:</p>
+                <p>&nbsp;&nbsp;<span class="php-keyword">def</span> <span class="php-class">__init__</span>(self,
+                  approval_mode: str = <span class="php-string">"guarded"</span>):</p>
+                <p>&nbsp;&nbsp;&nbsp;&nbsp;self.mcp = AssetManagementMCP(approval_mode=approval_mode)</p>
+                <p>&nbsp;&nbsp;&nbsp;&nbsp;self.guardrails = [<span class="php-string">"tenant_check"</span>, <span
+                    class="php-string">"rate_limit"</span>, <span class="php-string">"circuit_breaker"</span>]</p>
+                <br>
+                <p>&nbsp;&nbsp;<span class="php-keyword">async def</span> <span
+                    class="php-class">process_m365_request</span>(self, email_payload: dict) -&gt; dict:</p>
+                <p>&nbsp;&nbsp;&nbsp;&nbsp;<span class="php-comment"># M365 Graph intake -&gt; classify -&gt; match
+                    inventory -&gt; allocate</span></p>
+                <p>&nbsp;&nbsp;&nbsp;&nbsp;asset_need = self.classify_request(email_payload)</p>
+                <p>&nbsp;&nbsp;&nbsp;&nbsp;stock = <span class="php-keyword">await</span>
+                  self.mcp.match_inventory(asset_need)</p>
+                <p>&nbsp;&nbsp;&nbsp;&nbsp;<span class="php-keyword">return</span> <span
+                    class="php-keyword">await</span> self.mcp.allocate_with_audit(stock)</p>
+              </div>
+
+              <!-- Pane 3: System Telemetry -->
+              <div class="terminal-pane" id="pane-telemetry">
+                <p><span class="php-comment">// Production Scale &amp; AI Engineering Snapshot</span></p>
+                <p>{</p>
+                <p>&nbsp;&nbsp;<span class="php-string">"developer"</span>: <span class="php-string">"Santosh
+                    Jaiswal"</span>,</p>
+                <p>&nbsp;&nbsp;<span class="php-string">"experience_years"</span>: <span
+                    class="php-string">"5.7+"</span>,</p>
+                <p>&nbsp;&nbsp;<span class="php-string">"recent_lead_ai"</span>: <span class="php-string">"Asset IT
+                    Support Agent (FastAPI + MCP + M365)"</span>,</p>
+                <p>&nbsp;&nbsp;<span class="php-string">"rovo_pipeline"</span>: <span class="php-string">"BRD Creator
+                    -&gt; SRS Creator -&gt; Jira Ticket Creator"</span>,</p>
+                <p>&nbsp;&nbsp;<span class="php-string">"mappcall_active_users"</span>: <span
+                    class="php-string">"57,000+"</span>,</p>
+                <p>&nbsp;&nbsp;<span class="php-string">"trechto_crm_leads"</span>: <span class="php-string">"100,000+
+                    Active Records"</span>,</p>
+                <p>&nbsp;&nbsp;<span class="php-string">"infra"</span>: <span class="php-string">"Docker, AWS, Git,
+                    MySQL, PostgreSQL, Redis"</span></p>
+                <p>}</p>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
-  </div></section>
-</main>
-<footer><div class="wrap">© <span id="year"></span> Santosh Jaiswal. Built with HTML & CSS.</div></footer>
-<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  </section>
+
+  <!-- About Section (Executive Bento Grid) -->
+  <section id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Developer Profile</span>
+        <h2 class="section-title">Building reliable backends, multi-tenant SaaS &amp; AI agents</h2>
+        <p class="section-subtitle">Combining 5.7+ years of production PHP/Laravel architecture with Python, FastAPI,
+          MCP, and Atlassian Rovo AI automation.</p>
+      </div>
+
+      <div class="bento-grid">
+        <!-- Bento 1: Large Main Narrative & Architecture Pillars -->
+        <div class="bento-card bento-card-main">
+          <div>
+            <!-- Developer Identity Banner -->
+            <div class="bento-architect-header">
+              <img src="assets/images/santosh-avatar.png" alt="Santosh Jaiswal" class="bento-avatar-img">
+              <div>
+                <h4 class="bento-architect-name">Santosh Jaiswal</h4>
+                <p class="bento-architect-title">Full-Stack PHP, Laravel &amp; Agentic AI Developer</p>
+                <div class="bento-architect-location">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                  <span>Bhopal, Madhya Pradesh, India • 5.7+ Years Production Experience</span>
+                </div>
+              </div>
+            </div>
+
+            <div
+              style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.25rem;">
+              <span class="project-badge"
+                style="margin-bottom: 0; background: rgba(56, 189, 248, 0.12); border-color: rgba(56, 189, 248, 0.3); color: var(--accent-cyan); font-weight: 700;">
+                🏛️ Core Engineering Philosophy
+              </span>
+              <span class="timeline-period" style="font-size: 0.75rem;">Jan 2021 – Present</span>
+            </div>
+
+            <h3 style="font-size: clamp(1.4rem, 2vw, 1.85rem); color: #fff; margin-bottom: 1rem; line-height: 1.3;">
+              Full-Stack PHP Backends, Multi-Tenant Systems &amp; Autonomous AI Workflows
+            </h3>
+
+            <p style="color: var(--text-muted); font-size: 1rem; line-height: 1.7; margin-bottom: 1.25rem;">
+              I specialize in <strong>PHP development with Laravel (8–13), CodeIgniter 3, and Symfony 5.4</strong>,
+              alongside modern frontend and JavaScript stacks (<strong>React.js and Node.js</strong>). My production
+              work includes multi-tenant SaaS systems, role-based access control (RBAC), Stripe recurring billing,
+              geolocation tracking, real-time WebSocket chat, and database optimization.
+            </p>
+
+            <p style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.7; margin-bottom: 1.75rem;">
+              Recently, I led development on the <strong>Asset IT Support Agent</strong> (Python, FastAPI, Microsoft
+              Graph API, MCP, Docker, AWS) and built all three agents in the <strong>Atlassian Rovo
+                Requirements-to-Tickets AI Pipeline</strong> (BRD Creator, SRS Creator, Jira Ticket Creator), while
+              continuing to deepen my expertise in RAG, LangChain, and LangGraph.
+            </p>
+
+            <!-- 4 Architecture Pillars -->
+            <div style="margin-top: 1.5rem;">
+              <div class="bento-pillar-item">
+                <div class="bento-pillar-icon">🤖</div>
+                <div class="bento-pillar-text">
+                  <h5>Agentic AI, MCP &amp; Atlassian Rovo</h5>
+                  <p>Built MCP-backed Asset IT Support Agent with approval gates &amp; circuit breakers, plus
+                    BRD/SRS/Jira Rovo agents.</p>
+                </div>
+              </div>
+
+              <div class="bento-pillar-item">
+                <div class="bento-pillar-icon">⚡</div>
+                <div class="bento-pillar-text">
+                  <h5>High-Scale Backends &amp; Multi-Tenancy</h5>
+                  <p>Laravel 12 + React 19 CRMs, stancl/tenancy multi-tenant SaaS, 100K+ CRM leads &amp; 57K+ active
+                    users.</p>
+                </div>
+              </div>
+
+              <div class="bento-pillar-item">
+                <div class="bento-pillar-icon">💳</div>
+                <div class="bento-pillar-text">
+                  <h5>Payments, Geo &amp; Real-Time Integrations</h5>
+                  <p>Stripe recurring subscriptions &amp; webhooks (HappyFeet), Google Maps, Firebase, Twilio, WhatsApp
+                    &amp; Jio Calling.</p>
+                </div>
+              </div>
+
+              <div class="bento-pillar-item">
+                <div class="bento-pillar-icon">🐳</div>
+                <div class="bento-pillar-text">
+                  <h5>Containerized Workers &amp; AWS Ops</h5>
+                  <p>Dockerized FastAPI &amp; worker services, AWS S3 pipelines, tenant/domain checks, audit logging
+                    &amp; rate limiting.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div
+            style="margin-top: 1.75rem; padding-top: 1.25rem; border-top: 1px solid var(--border-color); display: flex; flex-wrap: wrap; gap: 0.5rem;">
+            <span
+              style="font-size: 0.75rem; font-family: var(--font-mono); padding: 0.25rem 0.65rem; border-radius: 4px; background: rgba(255,255,255,0.03); color: var(--text-muted); border: 1px solid var(--border-color);">Laravel
+              8–13 &amp; CI 3</span>
+            <span
+              style="font-size: 0.75rem; font-family: var(--font-mono); padding: 0.25rem 0.65rem; border-radius: 4px; background: rgba(255,255,255,0.03); color: var(--text-muted); border: 1px solid var(--border-color);">FastAPI
+              &amp; MCP</span>
+            <span
+              style="font-size: 0.75rem; font-family: var(--font-mono); padding: 0.25rem 0.65rem; border-radius: 4px; background: rgba(255,255,255,0.03); color: var(--text-muted); border: 1px solid var(--border-color);">Atlassian
+              Rovo</span>
+            <span
+              style="font-size: 0.75rem; font-family: var(--font-mono); padding: 0.25rem 0.65rem; border-radius: 4px; background: rgba(255,255,255,0.03); color: var(--text-muted); border: 1px solid var(--border-color);">Docker
+              &amp; AWS</span>
+          </div>
+        </div>
+
+        <!-- Bento 2: Production Impact Stats Tile -->
+        <div class="bento-card">
+          <div>
+            <span class="section-tag" style="margin-bottom: 0.75rem;">Verified Scale</span>
+            <h4 style="font-size: 1.2rem; color: #fff; margin-bottom: 1.25rem;">Production By The Numbers</h4>
+
+            <div class="bento-stat-grid">
+              <div class="bento-stat-box">
+                <div class="bento-stat-num">5.7+</div>
+                <div class="bento-stat-lbl">Years Experience</div>
+              </div>
+
+              <div class="bento-stat-box">
+                <div class="bento-stat-num">17+</div>
+                <div class="bento-stat-lbl">Systems Built</div>
+              </div>
+
+              <div class="bento-stat-box">
+                <div class="bento-stat-num">57K+</div>
+                <div class="bento-stat-lbl">MappCall Users</div>
+              </div>
+
+              <div class="bento-stat-box">
+                <div class="bento-stat-num">100K+</div>
+                <div class="bento-stat-lbl">Trechto CRM Leads</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bento 3: Quick Action & Resume Tile -->
+        <div class="bento-card">
+          <div>
+            <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 1rem;">
+              <span class="section-tag" style="margin-bottom: 0;">Direct Action</span>
+              <div class="status-badge-available"
+                style="padding: 0.2rem 0.65rem; border-radius: 50px; font-size: 0.75rem;">
+                <span class="pulse-dot" style="width: 6px; height: 6px;"></span>
+                <span>Let's Connect</span>
+              </div>
+            </div>
+
+            <h4 style="font-size: 1.15rem; color: #fff; margin-bottom: 0.5rem;">Backend, Full-Stack &amp; AI Delivery
+            </h4>
+            <p style="color: var(--text-muted); font-size: 0.875rem; line-height: 1.5; margin-bottom: 1.25rem;">
+              Looking for an experienced PHP/Laravel architect, Python/FastAPI AI engineer, or full-stack developer?
+            </p>
+
+            <div style="display: flex; flex-direction: column; gap: 0.75rem;">
+              <a href="assets/docs/Santosh_Jaiswal_Ats_Resume_sep_2026.pdf" download="Santosh_Jaiswal_Resume.pdf"
+                target="_blank" class="btn btn-primary"
+                style="justify-content: center; padding: 0.75rem 1.25rem; font-size: 0.9rem;">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="7 10 12 15 17 10"></polyline>
+                  <line x1="12" y1="15" x2="12" y2="3"></line>
+                </svg>
+                <span>Download Resume (PDF)</span>
+              </a>
+
+              <a href="https://wa.me/918085809137" target="_blank" rel="noopener noreferrer" class="btn btn-secondary"
+                style="justify-content: center; padding: 0.75rem 1.25rem; font-size: 0.9rem;">
+                <span>Chat on WhatsApp</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills & Tech Stack -->
+  <section id="skills" style="background: rgba(17, 24, 39, 0.4);">
+    <div class="container">
+      <div class="section-header center">
+        <span class="section-tag">Technical Arsenal</span>
+        <h2 class="section-title">Skills &amp; Capabilities</h2>
+        <p class="section-subtitle">Production competencies across full-stack PHP, Python/FastAPI, Agentic AI &amp; MCP
+          systems, and cloud infrastructure.</p>
+      </div>
+
+      <!-- Interactive Skills Category Filter Bar -->
+      <div class="skills-filter-bar">
+        <button class="skills-filter-btn active" data-filter="all">⚡ All Skills</button>
+        <button class="skills-filter-btn" data-filter="ai">🤖 AI, MCP &amp; Agents</button>
+        <button class="skills-filter-btn" data-filter="backend">🐘 Backend &amp; Frontend</button>
+        <button class="skills-filter-btn" data-filter="apis">💳 APIs &amp; Databases</button>
+        <button class="skills-filter-btn" data-filter="devops">🐳 Docker, AWS &amp; Security</button>
+      </div>
+
+      <!-- Category: AI & Agentic Systems Showcase -->
+      <div class="ai-systems-box" data-category="ai">
+        <div class="ai-systems-header">
+          <div class="ai-systems-title">
+            <span style="font-size: 2rem;">🤖</span>
+            <div>
+              <h3 style="font-size: 1.45rem; font-weight: 700; color: #fff; margin-bottom: 0.15rem;">AI, MCP &amp;
+                Agentic Systems</h3>
+              <p style="font-size: 0.9rem; color: #d8b4fe; margin-bottom: 0;">Production MCP asset support agent,
+                Atlassian Rovo multi-agent pipelines, and OpenAI audio insights</p>
+            </div>
+          </div>
+          <span class="ai-systems-badge">⚡ Production AI Stack</span>
+        </div>
+
+        <div class="ai-subcat-grid">
+          <!-- 1. Agent Platforms & MCP -->
+          <div class="ai-subcat-card">
+            <div class="ai-subcat-title">
+              <span>🛠️</span>
+              <span>1. Agent Platforms &amp; MCP</span>
+            </div>
+            <div class="skill-subgroup">
+              <span class="skill-subgroup-label">Atlassian Rovo &amp; MCP Services</span>
+              <div class="skill-tags">
+                <span class="ai-agent-pill">BRD Creator Agent</span>
+                <span class="ai-agent-pill">SRS Creator Agent</span>
+                <span class="ai-agent-pill">Jira Ticket Creator</span>
+                <span class="ai-agent-pill">Model Context Protocol (MCP)</span>
+                <span class="ai-agent-pill">Microsoft Graph API</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- 2. Agent Guardrails & Concepts -->
+          <div class="ai-subcat-card">
+            <div class="ai-subcat-title">
+              <span>🧠</span>
+              <span>2. Agent Safety &amp; Architecture</span>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-badge featured">Configurable Approval Modes</span>
+              <span class="skill-badge featured">Circuit Breakers &amp; Rate Limits</span>
+              <span class="skill-badge featured">Tenant / Domain Verification</span>
+              <span class="skill-badge">Audit Logging</span>
+              <span class="skill-badge">OpenAI Audio Analysis</span>
+              <span class="skill-badge">Prompt Engineering</span>
+            </div>
+          </div>
+
+          <!-- 3. Python, FastAPI & Next-Gen AI -->
+          <div class="ai-subcat-card">
+            <div class="ai-subcat-title">
+              <span>🐍</span>
+              <span>3. Python, FastAPI &amp; RAG</span>
+            </div>
+            <div class="skill-tags" style="margin-bottom: 1rem;">
+              <span class="skill-badge featured">Python</span>
+              <span class="skill-badge featured">FastAPI</span>
+              <span class="skill-badge featured">RAG</span>
+              <span class="skill-badge featured">LangChain &amp; LangGraph</span>
+              <span class="skill-badge">LLM Integration</span>
+            </div>
+            <div class="ai-note-box">
+              <strong>Production + Growth:</strong> Combining shipped FastAPI + MCP worker systems and Atlassian Rovo
+              agents with deep RAG and LangGraph orchestration.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 8 Core Software Engineering Categories Grid -->
+      <div class="skills-grid">
+        <!-- 1. Backend & Languages -->
+        <div class="card skill-category-card" data-category="backend">
+          <div class="skill-category-title">
+            <div class="skill-category-icon">🐘</div>
+            <h3>1. Backend &amp; Languages</h3>
+          </div>
+          <div class="skill-subgroup">
+            <span class="skill-subgroup-label">Core Languages</span>
+            <div class="skill-tags">
+              <span class="skill-badge featured">PHP</span>
+              <span class="skill-badge featured">Python</span>
+              <span class="skill-badge featured">JavaScript</span>
+              <span class="skill-badge">SQL</span>
+            </div>
+          </div>
+          <div class="skill-subgroup">
+            <span class="skill-subgroup-label">Frameworks</span>
+            <div class="skill-tags">
+              <span class="skill-badge featured">Laravel (8–13)</span>
+              <span class="skill-badge featured">FastAPI</span>
+              <span class="skill-badge featured">CodeIgniter 3</span>
+              <span class="skill-badge">Symfony 5.4</span>
+              <span class="skill-badge">Node.js / Express</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Frontend -->
+        <div class="card skill-category-card" data-category="backend">
+          <div class="skill-category-title">
+            <div class="skill-category-icon">💻</div>
+            <h3>2. Frontend &amp; UI</h3>
+          </div>
+          <div class="skill-subgroup">
+            <span class="skill-subgroup-label">Web Technologies</span>
+            <div class="skill-tags">
+              <span class="skill-badge featured">React.js (v19)</span>
+              <span class="skill-badge featured">Tailwind CSS</span>
+              <span class="skill-badge featured">HTML5 &amp; CSS3</span>
+              <span class="skill-badge">Blade &amp; Vite</span>
+            </div>
+          </div>
+          <div class="skill-subgroup">
+            <span class="skill-subgroup-label">UI Delivery</span>
+            <div class="skill-tags">
+              <span class="skill-badge">React Router &amp; DataTables</span>
+              <span class="skill-badge">Multi-Panel Admin UIs</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. Databases & Storage -->
+        <div class="card skill-category-card" data-category="apis">
+          <div class="skill-category-title">
+            <div class="skill-category-icon">💾</div>
+            <h3>3. Databases &amp; Storage</h3>
+          </div>
+          <div class="skill-subgroup">
+            <span class="skill-subgroup-label">Relational, NoSQL &amp; Cloud</span>
+            <div class="skill-tags">
+              <span class="skill-badge featured">MySQL</span>
+              <span class="skill-badge featured">PostgreSQL</span>
+              <span class="skill-badge featured">MongoDB</span>
+              <span class="skill-badge">AWS S3</span>
+              <span class="skill-badge">Query Optimization</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. APIs & Authentication -->
+        <div class="card skill-category-card" data-category="apis">
+          <div class="skill-category-title">
+            <div class="skill-category-icon">🌐</div>
+            <h3>4. APIs &amp; Authentication</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-badge featured">RESTful APIs</span>
+            <span class="skill-badge featured">JWT &amp; Laravel Sanctum</span>
+            <span class="skill-badge featured">Laravel Passport</span>
+            <span class="skill-badge">stancl/tenancy Multi-Tenancy</span>
+            <span class="skill-badge">Webhook Handlers</span>
+          </div>
+        </div>
+
+        <!-- 5. Third-Party Integrations -->
+        <div class="card skill-category-card" data-category="apis">
+          <div class="skill-category-title">
+            <div class="skill-category-icon">🔌</div>
+            <h3>5. Third-Party Integrations</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-badge featured">Stripe Recurring</span>
+            <span class="skill-badge featured">Microsoft Graph API</span>
+            <span class="skill-badge featured">Google Maps / Geo API</span>
+            <span class="skill-badge">Firebase &amp; Twilio</span>
+            <span class="skill-badge">Meta WhatsApp API</span>
+            <span class="skill-badge">Jio Calling &amp; FB Lead Ads</span>
+          </div>
+        </div>
+
+        <!-- 6. DevOps, Docker & Real-Time -->
+        <div class="card skill-category-card" data-category="devops">
+          <div class="skill-category-title">
+            <div class="skill-category-icon">🐳</div>
+            <h3>6. Docker, AWS &amp; Tools</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-badge featured">Docker (API &amp; Workers)</span>
+            <span class="skill-badge featured">AWS &amp; AWS SDK</span>
+            <span class="skill-badge featured">Git &amp; GitHub</span>
+            <span class="skill-badge">Laravel WebSockets</span>
+            <span class="skill-badge">Cron Jobs &amp; Composer</span>
+          </div>
+        </div>
+
+        <!-- 7. Product Domains -->
+        <div class="card skill-category-card" data-category="backend">
+          <div class="skill-category-title">
+            <div class="skill-category-icon">🧩</div>
+            <h3>7. Domain Architecture</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-badge featured">IT &amp; Financial Asset Systems</span>
+            <span class="skill-badge featured">CRM &amp; LMS Platforms</span>
+            <span class="skill-badge featured">Multi-Tenant SaaS</span>
+            <span class="skill-badge">POS &amp; E-Commerce</span>
+            <span class="skill-badge">Taxi &amp; MLM Systems</span>
+          </div>
+        </div>
+
+        <!-- 8. Security & Leadership -->
+        <div class="card skill-category-card" data-category="devops">
+          <div class="skill-category-title">
+            <div class="skill-category-icon">🛡️</div>
+            <h3>8. Security &amp; Leadership</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-badge featured">Spatie &amp; Branch RBAC</span>
+            <span class="skill-badge featured">Circuit Breakers &amp; Audit Logs</span>
+            <span class="skill-badge featured">Lead Developer</span>
+            <span class="skill-badge">DomPDF &amp; PhpSpreadsheet</span>
+            <span class="skill-badge">Number Masking</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Work Experience Timeline -->
+  <section id="experience">
+    <div class="container">
+      <div class="section-header center">
+        <span class="section-tag">Career History</span>
+        <h2 class="section-title">Professional Experience</h2>
+        <p class="section-subtitle">Chronological progression of backend engineering, AI/MCP automation, and technical
+          leadership.</p>
+      </div>
+
+      <div class="timeline">
+        <!-- Experience Item 1 -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Software Engineer (PHP &amp; AI Lead Developer)</h3>
+                <span class="timeline-company">Quasar Digital Solutions Pvt. Ltd. • Bhopal, MP</span>
+              </div>
+              <span class="timeline-period">Dec 2025 — Present</span>
+            </div>
+            <p class="timeline-desc">
+              Building backend modules, multi-tenant platforms, and centralized asset management systems using Laravel,
+              CodeIgniter, and Core PHP, alongside Stripe recurring billing and reporting. Also led development of the
+              Asset IT Support Agent (Python, FastAPI, Microsoft Graph API, MCP, Docker, AWS) and built Atlassian Rovo
+              AI workflow agents (BRD Creator, SRS Creator, Jira Ticket Creator).
+            </p>
+            <div class="timeline-tags">
+              <span>Laravel 12 &amp; Core PHP</span>
+              <span>Python &amp; FastAPI</span>
+              <span>MCP &amp; Graph API</span>
+              <span>Atlassian Rovo AI</span>
+              <span>Docker &amp; AWS</span>
+              <span>Stripe Recurring</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Experience Item 2 -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Associate Application Developer</h3>
+                <span class="timeline-company">EncureIT Systems Pvt. Ltd. • Pune, MH</span>
+              </div>
+              <span class="timeline-period">Jun 2022 — Oct 2025</span>
+            </div>
+            <p class="timeline-desc">
+              Handled backend &amp; full-stack development using Laravel and CodeIgniter; built and maintained REST APIs
+              consumed by web and mobile apps. Implemented authentication (JWT / Passport), multi-role panels (admin,
+              vendor, hospital, agency, user), real-time driver tracking, cron jobs for scheduled notifications, and
+              integrations with Google Maps, Stripe, and Firebase.
+            </p>
+            <div class="timeline-tags">
+              <span>Laravel</span>
+              <span>CodeIgniter</span>
+              <span>REST APIs</span>
+              <span>JWT / Passport</span>
+              <span>Google Maps</span>
+              <span>Stripe &amp; Firebase</span>
+              <span>Cron Jobs</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Experience Item 3 -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Junior PHP Developer</h3>
+                <span class="timeline-company">Infocentroid Software Solution • Indore, MP</span>
+              </div>
+              <span class="timeline-period">Jan 2021 — Jun 2022</span>
+            </div>
+            <p class="timeline-desc">
+              Worked primarily in Laravel, CodeIgniter, and WordPress building backend modules and admin dashboards. Led
+              a five-member team for select projects, coordinating development and delivery, while developing e-commerce
+              and POS backend features, inventory management, and reporting modules.
+            </p>
+            <div class="timeline-tags">
+              <span>Laravel</span>
+              <span>CodeIgniter</span>
+              <span>WordPress</span>
+              <span>Team Lead (5 Members)</span>
+              <span>E-Commerce &amp; POS</span>
+              <span>Inventory &amp; Reports</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section id="education">
+    <div class="container">
+      <div class="section-header center">
+        <span class="section-tag">Academic Background</span>
+        <h2 class="section-title">Education &amp; Qualifications</h2>
+        <p class="section-subtitle">Engineering foundation and formal technical education from Jabalpur, Madhya Pradesh.
+        </p>
+      </div>
+
+      <div class="education-grid">
+        <!-- Education 1 -->
+        <div class="education-card">
+          <div>
+            <div class="education-icon-wrap">🎓</div>
+            <h3 class="education-degree">Bachelor of Engineering (M.E.)</h3>
+            <div class="education-institution">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <span>Guru Ramdas Khalsa Institute of Science &amp; Technology (GRKIST), Jabalpur</span>
+            </div>
+            <p class="education-desc">
+              Completed four-year undergraduate engineering degree building strong analytical problem-solving, systems
+              thinking, and structured engineering fundamentals.
+            </p>
+          </div>
+          <div class="education-meta">
+            <span class="education-period">2013 — 2017</span>
+            <span class="skill-badge featured" style="font-size: 0.75rem;">Bachelor's Degree</span>
+          </div>
+        </div>
+
+        <!-- Education 2 -->
+        <div class="education-card">
+          <div>
+            <div class="education-icon-wrap">📜</div>
+            <h3 class="education-degree">Higher Secondary (12th) &amp; High School (10th)</h3>
+            <div class="education-institution">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <span>Guru Govind Singh Khalsa H.S School</span>
+            </div>
+            <p class="education-desc">
+              Completed Higher Secondary (2012–2013) and High School (2010–2011) education with strong academic
+              grounding in mathematics and science.
+            </p>
+          </div>
+          <div class="education-meta">
+            <span class="education-period">2010 — 2013</span>
+            <span class="skill-badge" style="font-size: 0.75rem;">Secondary Education</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Projects -->
+  <section id="projects" style="background: rgba(17, 24, 39, 0.4);">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Case Studies &amp; AI Innovations</span>
+        <h2 class="section-title">Featured Projects</h2>
+        <p class="section-subtitle">Autonomous AI agent pipelines, MCP-powered IT support automation, open-source GitHub
+          systems, and high-scale web platforms.</p>
+      </div>
+
+      <!-- Flagship Project: Atlassian AI Agents Pipeline -->
+      <div class="pipeline-showcase-box">
+        <div
+          style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 1rem;">
+          <div>
+            <span class="project-badge"
+              style="background: rgba(56, 189, 248, 0.15); border-color: rgba(56, 189, 248, 0.35); color: var(--accent-cyan);">
+              🤖 Flagship AI Innovation • Atlassian Rovo (All Agents Built)
+            </span>
+            <h3
+              style="font-size: clamp(1.6rem, 2.8vw, 2.2rem); color: #fff; margin-top: 0.5rem; letter-spacing: -0.02em;">
+              End-to-End Requirements-to-Tickets AI Pipeline
+            </h3>
+          </div>
+          <span class="status-badge-available"
+            style="padding: 0.35rem 0.85rem; border-radius: 50px; font-size: 0.825rem; font-weight: 600;">
+            ✔ In Active Production Use
+          </span>
+        </div>
+
+        <!-- Tagline Banner -->
+        <div class="pipeline-quote-banner">
+          “Built and deployed all AI agents on <strong>Atlassian Rovo</strong> for documentation and project workflow
+          automation: <strong>BRD Creator</strong>, <strong>SRS Creator</strong>, and <strong>Jira Ticket
+            Creator</strong>, forming an end-to-end requirements-to-tickets pipeline.”
+        </div>
+
+        <!-- Visual Pipeline Flow Diagram -->
+        <div class="pipeline-flow-container">
+          <div class="pipeline-flow-title">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+            </svg>
+            <span>Automated Requirements-to-Tickets Pipeline Architecture</span>
+          </div>
+
+          <div class="pipeline-diagram">
+            <!-- Step 1 -->
+            <div class="pipeline-step">
+              <span class="pipeline-step-num">STEP 1</span>
+              <div class="pipeline-step-icon">📝</div>
+              <div class="pipeline-step-name">Client Requirements</div>
+              <div class="pipeline-step-desc">Raw feature notes &amp; client briefs</div>
+            </div>
+
+            <div class="pipeline-arrow">➔</div>
+
+            <!-- Step 2 -->
+            <div class="pipeline-step"
+              style="border-color: rgba(56, 189, 248, 0.4); background: rgba(56, 189, 248, 0.05);">
+              <span class="pipeline-step-num" style="background: rgba(56, 189, 248, 0.2);">AI AGENT #1</span>
+              <div class="pipeline-step-icon">📄</div>
+              <div class="pipeline-step-name">BRD Creator Agent</div>
+              <div class="pipeline-step-desc">Generates complete Confluence BRD</div>
+            </div>
+
+            <div class="pipeline-arrow">➔</div>
+
+            <!-- Step 3 -->
+            <div class="pipeline-step"
+              style="border-color: rgba(99, 102, 241, 0.4); background: rgba(99, 102, 241, 0.05);">
+              <span class="pipeline-step-num" style="background: rgba(99, 102, 241, 0.2); color: #c7d2fe;">AI AGENT
+                #2</span>
+              <div class="pipeline-step-icon">⚙️</div>
+              <div class="pipeline-step-name">SRS Creator Agent</div>
+              <div class="pipeline-step-desc">Produces technical specifications</div>
+            </div>
+
+            <div class="pipeline-arrow">➔</div>
+
+            <!-- Step 4 -->
+            <div class="pipeline-step"
+              style="border-color: rgba(16, 185, 129, 0.4); background: rgba(16, 185, 129, 0.05);">
+              <span class="pipeline-step-num" style="background: rgba(16, 185, 129, 0.2); color: #34d399;">AI AGENT
+                #3</span>
+              <div class="pipeline-step-icon">🎫</div>
+              <div class="pipeline-step-name">Jira Ticket Creator</div>
+              <div class="pipeline-step-desc">Epics, Stories, Tasks &amp; Subtasks</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Metrics Strip -->
+        <div class="pipeline-metrics-strip">
+          <div class="metric-card">
+            <div class="metric-icon-box">⏱️</div>
+            <div>
+              <h4>4h ➔ 20 Mins</h4>
+              <p>BRD creation time reduced by over 85%</p>
+            </div>
+          </div>
+
+          <div class="metric-card">
+            <div class="metric-icon-box">⚡</div>
+            <div>
+              <h4>60% Time Saved</h4>
+              <p>Overall documentation &amp; review lifecycle</p>
+            </div>
+          </div>
+
+          <div class="metric-card">
+            <div class="metric-icon-box">🎯</div>
+            <div>
+              <h4>100% Traceability</h4>
+              <p>Zero manual ticket generation errors</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Individual Agents Breakdown Cards -->
+        <div class="agents-grid">
+          <div class="agent-card">
+            <div>
+              <div class="agent-header">
+                <div class="agent-icon">📄</div>
+                <div>
+                  <h4 class="agent-title">BRD Creator Agent</h4>
+                  <span style="font-size: 0.75rem; color: var(--accent-cyan); font-family: var(--font-mono);">Atlassian
+                    Rovo / Confluence</span>
+                </div>
+              </div>
+              <p class="agent-desc">
+                Translates raw client requirements and stakeholder notes into structured Business Requirement Documents
+                (BRDs) inside Confluence.
+              </p>
+            </div>
+            <div>
+              <span class="agent-impact-tag">Impact: BRD time cut from 4h to 20m</span>
+              <div class="project-tech" style="margin-bottom: 0;">
+                <span>Atlassian Rovo</span>
+                <span>Confluence</span>
+                <span>Prompt Engineering</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="agent-card">
+            <div>
+              <div class="agent-header">
+                <div class="agent-icon" style="color: #a855f7; background: rgba(168, 85, 247, 0.1);">⚙️</div>
+                <div>
+                  <h4 class="agent-title">SRS Creator Agent</h4>
+                  <span style="font-size: 0.75rem; color: #c084fc; font-family: var(--font-mono);">System
+                    Specifications</span>
+                </div>
+              </div>
+              <p class="agent-desc">
+                Ingests the generated BRD to produce Software Requirement Specifications (SRS) with technical
+                constraints, schemas, and acceptance criteria.
+              </p>
+            </div>
+            <div>
+              <span class="agent-impact-tag"
+                style="background: rgba(168, 85, 247, 0.1); border-color: rgba(168, 85, 247, 0.3); color: #d8b4fe;">Impact:
+                High consistency &amp; speed</span>
+              <div class="project-tech" style="margin-bottom: 0;">
+                <span>System Architecture</span>
+                <span>Structured Output</span>
+                <span>Technical Specs</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="agent-card">
+            <div>
+              <div class="agent-header">
+                <div class="agent-icon" style="color: #10b981; background: rgba(16, 185, 129, 0.1);">🎫</div>
+                <div>
+                  <h4 class="agent-title">Jira Ticket Creator Agent</h4>
+                  <span style="font-size: 0.75rem; color: #34d399; font-family: var(--font-mono);">Automated Backlog
+                    Generation</span>
+                </div>
+              </div>
+              <p class="agent-desc">
+                Breaks down the SRS into structured Jira Epics, User Stories, Tasks, and Sub-tasks with acceptance
+                criteria ready for sprint planning.
+              </p>
+            </div>
+            <div>
+              <span class="agent-impact-tag">Impact: Eliminates manual ticket entry</span>
+              <div class="project-tech" style="margin-bottom: 0;">
+                <span>Jira REST API</span>
+                <span>Epics &amp; Subtasks</span>
+                <span>Backlog Automation</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-header" style="margin-bottom: 2rem; margin-top: 2rem;">
+        <span class="section-tag">Recent AI, GitHub &amp; Production Systems</span>
+        <h3 style="font-size: 1.8rem; color: #fff;">Flagship Engineering &amp; Full-Stack Projects</h3>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project 1: Asset IT Support Agent -->
+        <div class="card project-card">
+          <div>
+            <div class="project-img-wrapper">
+              <img src="assets/images/project-asset-agent.svg" alt="Asset IT Support Agent Architecture"
+                class="project-img" loading="lazy">
+              <div class="project-img-overlay">
+                <span class="project-img-tag">🤖 Python • FastAPI • MCP • AWS</span>
+                <span class="project-img-live">● Recent Lead Project</span>
+              </div>
+            </div>
+
+            <div
+              style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem; flex-wrap: wrap; gap: 0.5rem;">
+              <span class="project-badge"
+                style="margin-bottom: 0; background: rgba(56, 189, 248, 0.12); border-color: rgba(56, 189, 248, 0.3); color: var(--accent-cyan);">
+                🤖 AI IT Support &amp; MCP • Lead Developer
+              </span>
+              <span class="status-badge-available"
+                style="padding: 0.2rem 0.6rem; border-radius: 50px; font-size: 0.75rem;">Recent</span>
+            </div>
+            <h3 class="project-title">Asset IT Support Agent</h3>
+            <p class="project-desc">
+              Built an AI-assisted IT support platform that processes Microsoft 365 mailbox requests, classifies asset
+              needs, matches available inventory, and streamlines equipment allocation.
+            </p>
+
+            <ul
+              style="list-style: none; margin-bottom: 1.25rem; font-size: 0.875rem; color: var(--text-muted); display: flex; flex-direction: column; gap: 0.4rem;">
+              <li><span style="color: var(--accent-cyan); font-weight: bold;">✔</span> <strong>MCP Service
+                  Integration:</strong> Connected the Asset Management System via an MCP service with configurable
+                approval modes and controls for inventory writes.</li>
+              <li><span style="color: var(--accent-cyan); font-weight: bold;">✔</span> <strong>Operational
+                  Guardrails:</strong> Implemented request verification, tenant/domain checks, audit logging, rate
+                limits, and circuit-breaker protections.</li>
+              <li><span style="color: var(--accent-cyan); font-weight: bold;">✔</span> <strong>Containerized AWS
+                  Ops:</strong> Containerized worker and API services with Docker and prepared production deployment
+                workflows for AWS.</li>
+            </ul>
+          </div>
+          <div class="project-meta">
+            <div class="project-tech">
+              <span
+                style="background: rgba(56, 189, 248, 0.12); color: var(--accent-cyan); border: 1px solid rgba(56, 189, 248, 0.25);">Python
+                &amp; FastAPI</span>
+              <span>MySQL</span>
+              <span>Microsoft Graph API</span>
+              <span>MCP</span>
+              <span>Docker</span>
+              <span>AWS</span>
+            </div>
+            <div class="project-links">
+              <a href="#contact" class="project-link">
+                <span>Discuss Architecture</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M7 17l9.2-9.2M17 17V8H8" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: HappyFeet -->
+        <div class="card project-card">
+          <div>
+            <div class="project-img-wrapper">
+              <img src="assets/images/project-happyfeet.jpg"
+                alt="HappyFeet Sports Fintech &amp; Youth Soccer SaaS Platform" class="project-img" loading="lazy">
+              <div class="project-img-overlay">
+                <span class="project-img-tag">⚽ Core PHP • Stripe Fintech</span>
+                <span class="project-img-live">● Web • iOS • Android</span>
+              </div>
+            </div>
+
+            <div
+              style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem; flex-wrap: wrap; gap: 0.5rem;">
+              <span class="project-badge" style="margin-bottom: 0;">⚽ Core PHP • Sports Fintech SaaS (Web, iOS,
+                Android)</span>
+              <span class="timeline-period" style="font-size: 0.75rem;">Jul 2024 – Aug 2026</span>
+            </div>
+            <h3 class="project-title">HappyFeet — Sports Fintech &amp; Youth Soccer SaaS</h3>
+            <p class="project-desc">
+              Web and mobile application ecosystem built in <strong>Core PHP</strong> for youth soccer and fitness
+              programs, providing franchises with an automated business, recurring billing, and reporting platform.
+            </p>
+
+            <ul
+              style="list-style: none; margin-bottom: 1.25rem; font-size: 0.875rem; color: var(--text-muted); display: flex; flex-direction: column; gap: 0.4rem;">
+              <li><span style="color: var(--accent-cyan); font-weight: bold;">✔</span> <strong>Stripe Subscriptions
+                  &amp; Webhooks:</strong> Automated recurring membership billing, plan renewals, and webhook
+                synchronization.</li>
+              <li><span style="color: var(--accent-cyan); font-weight: bold;">✔</span> <strong>League &amp; School
+                  Classes:</strong> Dynamic scheduling, school roster assignments, and curriculum management.</li>
+              <li><span style="color: var(--accent-cyan); font-weight: bold;">✔</span> <strong>Reporting &amp;
+                  Attendance:</strong> Real-time attendance across Web/iOS/Android, deposits/payouts, gear management,
+                and coach dispatch.</li>
+            </ul>
+          </div>
+          <div class="project-meta">
+            <div class="project-tech">
+              <span
+                style="background: rgba(251, 191, 36, 0.12); color: #fbbf24; border: 1px solid rgba(251, 191, 36, 0.25);">Core
+                PHP</span>
+              <span
+                style="background: rgba(16, 185, 129, 0.12); color: #34d399; border: 1px solid rgba(16, 185, 129, 0.25);">Stripe
+                Gateway</span>
+              <span>Webhooks</span>
+              <span>REST APIs (iOS/Android)</span>
+              <span>MySQL</span>
+            </div>
+            <div class="project-links">
+              <a href="#contact" class="project-link">
+                <span>Discuss Architecture</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M7 17l9.2-9.2M17 17V8H8" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3: Trechto LLM CRM Full-Stack App (GitHub) -->
+        <div class="card project-card">
+          <div>
+            <div class="project-img-wrapper">
+              <img src="assets/images/project-trechto-fullstack.svg" alt="Trechto LLM CRM Full-Stack App"
+                class="project-img" loading="lazy">
+              <div class="project-img-overlay">
+                <span class="project-img-tag">🔥 Laravel 12 + React 19</span>
+                <span class="project-img-live">● GitHub Repo</span>
+              </div>
+            </div>
+
+            <div
+              style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem; flex-wrap: wrap; gap: 0.5rem;">
+              <span class="project-badge" style="margin-bottom: 0;">📊 Full-Stack CRM • GitHub Project</span>
+              <span class="timeline-period" style="font-size: 0.75rem;">Laravel 12 + React 19</span>
+            </div>
+            <h3 class="project-title">Trechto LLM CRM Full-Stack App</h3>
+            <p class="project-desc">
+              Full-stack multi-branch CRM platform pairing a <strong>Laravel 12</strong> versioned REST API
+              (<code>/api/v1</code>) with a <strong>React 19</strong> SPA frontend (<code>crm-frontend</code>) and
+              JWT/Sanctum security.
+            </p>
+
+            <ul
+              style="list-style: none; margin-bottom: 1.25rem; font-size: 0.875rem; color: var(--text-muted); display: flex; flex-direction: column; gap: 0.4rem;">
+              <li><span style="color: var(--accent-cyan); font-weight: bold;">✔</span> <strong>Dynamic Lead
+                  Forms:</strong> Configurable <code>FormSection</code>, <code>DynamicLeadField</code>, and
+                <code>DynamicFieldOption</code> controllers.</li>
+              <li><span style="color: var(--accent-cyan); font-weight: bold;">✔</span> <strong>Branch-Level
+                  RBAC:</strong> Granular module &amp; sub-module permissions per branch, roles, employees, and
+                subscriptions.</li>
+              <li><span style="color: var(--accent-cyan); font-weight: bold;">✔</span> <strong>React 19
+                  Frontend:</strong> React Router v7, DataTables, Flatpickr, React Select, and JWT-authenticated
+                dashboards.</li>
+            </ul>
+          </div>
+          <div class="project-meta">
+            <div class="project-tech">
+              <span
+                style="background: rgba(244, 63, 94, 0.12); color: #fb7185; border: 1px solid rgba(244, 63, 94, 0.25);">Laravel
+                12</span>
+              <span>React 19</span>
+              <span>JWT &amp; Sanctum</span>
+              <span>REST API v1</span>
+              <span>Tailwind CSS</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/santoshjai678-stack/trechto_llm_crm_fullstack_app" target="_blank"
+                rel="noopener noreferrer" class="project-link" style="color: var(--accent-cyan); font-weight: 700;">
+                <span>View on GitHub</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4: Blue Iris (GitHub) -->
+        <div class="card project-card">
+          <div>
+            <div class="project-img-wrapper">
+              <img src="assets/images/project-blue-iris.svg" alt="Blue Iris Multi-Tenant SaaS Platform"
+                class="project-img" loading="lazy">
+              <div class="project-img-overlay">
+                <span class="project-img-tag">🏢 Laravel 12 • stancl/tenancy</span>
+                <span class="project-img-live">● GitHub Repo</span>
+              </div>
+            </div>
+
+            <div
+              style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem; flex-wrap: wrap; gap: 0.5rem;">
+              <span class="project-badge"
+                style="margin-bottom: 0; background: rgba(168, 85, 247, 0.12); border-color: rgba(168, 85, 247, 0.3); color: #c084fc;">
+                🏢 Multi-Tenant SaaS • GitHub Project
+              </span>
+              <span class="timeline-period" style="font-size: 0.75rem;">Laravel 12</span>
+            </div>
+            <h3 class="project-title">Blue Iris — Multi-Tenant SaaS Platform</h3>
+            <p class="project-desc">
+              Multi-tenant Laravel 12 application powered by <strong>stancl/tenancy</strong> with dedicated Superadmin
+              tenant provisioning and isolated Tenant operations portals.
+            </p>
+
+            <ul
+              style="list-style: none; margin-bottom: 1.25rem; font-size: 0.875rem; color: var(--text-muted); display: flex; flex-direction: column; gap: 0.4rem;">
+              <li><span style="color: var(--accent-cyan); font-weight: bold;">✔</span> <strong>Superadmin &amp; Tenant
+                  Isolation:</strong> Separate Superadmin and Tenant controllers, auth guards, and
+                <code>routes/tenant.php</code>.</li>
+              <li><span style="color: var(--accent-cyan); font-weight: bold;">✔</span> <strong>Salon &amp; Workforce
+                  Modules:</strong> Manages salons, employees, designations, task categories, and survey questions.</li>
+              <li><span style="color: var(--accent-cyan); font-weight: bold;">✔</span> <strong>RBAC &amp;
+                  Exports:</strong> Spatie Laravel Permission, Yajra DataTables, DomPDF, Maatwebsite Excel &amp; API v1.
+              </li>
+            </ul>
+          </div>
+          <div class="project-meta">
+            <div class="project-tech">
+              <span>Laravel 12</span>
+              <span>stancl/tenancy</span>
+              <span>Spatie RBAC</span>
+              <span>DomPDF &amp; Excel</span>
+              <span>DataTables</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/santoshjai678-stack/blue_iris" target="_blank" rel="noopener noreferrer"
+                class="project-link" style="color: var(--accent-cyan); font-weight: 700;">
+                <span>View on GitHub</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 5: Asset Management (GitHub) -->
+        <div class="card project-card">
+          <div>
+            <div class="project-img-wrapper">
+              <img src="assets/images/project-asset-management.svg" alt="Quasar Asset Management System"
+                class="project-img" loading="lazy">
+              <div class="project-img-overlay">
+                <span class="project-img-tag">💼 Core PHP • AWS SDK • Reports</span>
+                <span class="project-img-live">● GitHub Repo</span>
+              </div>
+            </div>
+
+            <div
+              style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem; flex-wrap: wrap; gap: 0.5rem;">
+              <span class="project-badge"
+                style="margin-bottom: 0; background: rgba(16, 185, 129, 0.12); border-color: rgba(16, 185, 129, 0.3); color: #34d399;">
+                💼 Financial &amp; IT Assets • GitHub Project
+              </span>
+              <span class="timeline-period" style="font-size: 0.75rem;">Quasar Platform</span>
+            </div>
+            <h3 class="project-title">Asset Management Platform (Quasar)</h3>
+            <p class="project-desc">
+              Centralized asset tracking and assignment platform built for Quasar to manage both <strong>Financial and
+                IT assets</strong> across teams and employees—also integrated with the MCP IT Support Agent.
+            </p>
+
+            <ul
+              style="list-style: none; margin-bottom: 1.25rem; font-size: 0.875rem; color: var(--text-muted); display: flex; flex-direction: column; gap: 0.4rem;">
+              <li><span style="color: var(--accent-cyan); font-weight: bold;">✔</span> <strong>Inventory &amp;
+                  Allocation:</strong> Dedicated <code>assets_manage</code>, <code>asset_allocation</code>, employee
+                profiles, and system configuration modules.</li>
+              <li><span style="color: var(--accent-cyan); font-weight: bold;">✔</span> <strong>Exports &amp;
+                  Alerts:</strong> Automated PDF/Excel reporting (DomPDF, PhpSpreadsheet) and email workflows via
+                PHPMailer.</li>
+              <li><span style="color: var(--accent-cyan); font-weight: bold;">✔</span> <strong>Cloud
+                  Integration:</strong> Powered by Core PHP, AJAX workflows, MySQL scripts, and AWS SDK PHP.</li>
+            </ul>
+          </div>
+          <div class="project-meta">
+            <div class="project-tech">
+              <span>Core PHP</span>
+              <span>MySQL</span>
+              <span>AWS SDK PHP</span>
+              <span>DomPDF &amp; Excel</span>
+              <span>PHPMailer</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/santoshjai678-stack/asset_management" target="_blank"
+                rel="noopener noreferrer" class="project-link" style="color: var(--accent-cyan); font-weight: 700;">
+                <span>View on GitHub</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 6: MappCall -->
+        <div class="card project-card">
+          <div>
+            <div class="project-img-wrapper">
+              <img src="assets/images/project-mappcall.svg" alt="MappCall Service Providing Platform Architecture"
+                class="project-img" loading="lazy">
+              <div class="project-img-overlay">
+                <span class="project-img-tag">📞 CodeIgniter 3 • Lead Developer</span>
+                <span class="project-img-live">● 57,000+ Active Users</span>
+              </div>
+            </div>
+
+            <div
+              style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem; flex-wrap: wrap; gap: 0.5rem;">
+              <span class="project-badge" style="margin-bottom: 0;">📞 Service Platform • Lead Developer</span>
+              <span class="status-badge-available"
+                style="padding: 0.2rem 0.6rem; border-radius: 50px; font-size: 0.75rem;">57K+ Users</span>
+            </div>
+            <h3 class="project-title">MappCall — Service Providing Platform</h3>
+            <p class="project-desc">
+              Production CodeIgniter 3 platform serving <strong>57,000 active users</strong>, uniting product &amp;
+              service management, customer inquiries, e-commerce modules, and job posting workflows.
+            </p>
+
+            <ul
+              style="list-style: none; margin-bottom: 1.25rem; font-size: 0.875rem; color: var(--text-muted); display: flex; flex-direction: column; gap: 0.4rem;">
+              <li><span style="color: var(--accent-cyan); font-weight: bold;">✔</span> <strong>Telecom &amp;
+                  Privacy:</strong> Integrated Jio Calling, SMS gateway, and number masking for secure user-provider
+                calls.</li>
+              <li><span style="color: var(--accent-cyan); font-weight: bold;">✔</span> <strong>Omnichannel &amp;
+                  Geo:</strong> Connected Meta WhatsApp API and Google Geo API for location-aware service discovery.
+              </li>
+              <li><span style="color: var(--accent-cyan); font-weight: bold;">✔</span> <strong>Full Workflows:</strong>
+                Engineered products/services catalog, inquiry routing, e-commerce, and job workflows.</li>
+            </ul>
+          </div>
+          <div class="project-meta">
+            <div class="project-tech">
+              <span
+                style="background: rgba(56, 189, 248, 0.12); color: var(--accent-cyan); border: 1px solid rgba(56, 189, 248, 0.25);">CodeIgniter
+                3</span>
+              <span>MySQL</span>
+              <span>REST APIs</span>
+              <span>Jio Calling</span>
+              <span>Meta WhatsApp API</span>
+              <span>Google Geo API</span>
+            </div>
+            <div class="project-links">
+              <a href="#contact" class="project-link">
+                <span>Discuss Architecture</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M7 17l9.2-9.2M17 17V8H8" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- More Projects Banner / CTA -->
+      <div
+        style="margin-top: 2.75rem; text-align: center; background: rgba(17, 24, 39, 0.6); border: 1px dashed rgba(56, 189, 248, 0.3); border-radius: 16px; padding: 2.25rem 1.5rem; backdrop-filter: var(--glass-blur);">
+        <div
+          style="display: inline-flex; align-items: center; gap: 0.5rem; font-size: 0.8rem; font-family: var(--font-mono); color: var(--accent-cyan); background: rgba(56, 189, 248, 0.1); padding: 0.3rem 0.8rem; border-radius: 50px; margin-bottom: 0.85rem; border: 1px solid rgba(56, 189, 248, 0.25);">
+          <span>🚀 Complete Project Archive (17+ Platforms)</span>
+        </div>
+        <h4 style="font-size: 1.35rem; color: #fff; margin-bottom: 0.5rem;">Explore all 17+ production &amp; AI systems
+          I've built</h4>
+        <p style="color: var(--text-muted); font-size: 0.95rem; max-width: 650px; margin: 0 auto 1.5rem auto;">
+          View full case studies including <strong>Trechto CRM &amp; LMS (100K+ Leads + OpenAI Audio)</strong>,
+          <strong>Digifen (WebSockets + React)</strong>, <strong>Farm Hygiene (Laravel 12 POS)</strong>, <strong>Comeet
+            (Laravel 11 Events)</strong>, <strong>CNL CABS &amp; Taxi Multi-Panel</strong>, <strong>Tada Gestion
+            Location</strong>, and <strong>Subsidize (Symfony 5.4)</strong>.
+        </p>
+        <a href="projects.html" class="btn btn-primary" id="viewAllProjectsBtn"
+          style="display: inline-flex; align-items: center; gap: 0.65rem; padding: 0.85rem 1.85rem; font-weight: 700; border-radius: 10px;">
+          <span>View All 17+ Projects &amp; Case Studies</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Architecture Philosophy -->
+  <section id="architecture">
+    <div class="container">
+      <div class="architecture-box">
+        <span class="section-tag">Engineering Approach</span>
+        <h2 style="font-size: 2.2rem; margin-bottom: 1rem;">How I Build &amp; Scale Applications</h2>
+        <p style="color: var(--text-muted); max-width: 700px; font-size: 1.05rem;">
+          Reliable production software—whether a high-volume PHP SaaS or an autonomous AI agent—demands strict safety
+          controls, clean database design, and resilient integrations.
+        </p>
+
+        <div class="architecture-grid">
+          <div class="arch-item">
+            <h4>1. Database Optimization</h4>
+            <p>Structured MySQL &amp; PostgreSQL schemas and tuned queries handling 100,000+ active CRM records cleanly.
+            </p>
+          </div>
+          <div class="arch-item">
+            <h4>2. AI Guardrails &amp; MCP</h4>
+            <p>Configurable approval modes, tenant/domain checks, audit logs, rate limits, and circuit-breaker
+              protections.</p>
+          </div>
+          <div class="arch-item">
+            <h4>3. Real-Time &amp; Cloud Ops</h4>
+            <p>WebSocket chat, Dockerized FastAPI &amp; worker containers, AWS S3 storage, and reliable cron
+              notifications.</p>
+          </div>
+          <div class="arch-item">
+            <h4>4. Multi-Tenant &amp; RBAC</h4>
+            <p>Strict JWT, Sanctum, Passport, and Spatie/branch RBAC isolating tenants, admins, recruiters, and users.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LinkedIn & GitHub Showcase Section -->
+  <section id="linkedin" style="padding-bottom: 2rem;">
+    <div class="container">
+      <div class="linkedin-showcase-box">
+        <div class="linkedin-showcase-grid">
+          <!-- Left Column: Story & Call to action -->
+          <div>
+            <div class="linkedin-badge-tag">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+              </svg>
+              <span>Professional Network</span>
+            </div>
+
+            <h2 style="font-size: clamp(1.8rem, 3vw, 2.4rem); margin-bottom: 1rem; color: #fff;">
+              Let's Connect on <span style="color: #38bdf8;">LinkedIn &amp; GitHub</span>
+            </h2>
+
+            <p style="color: var(--text-muted); font-size: 1.05rem; line-height: 1.7; margin-bottom: 1.75rem;">
+              I connect with engineering managers, founders, and developers to collaborate on <strong>scalable PHP &amp;
+                Laravel backends</strong>, <strong>multi-tenant SaaS</strong>, and <strong>Python / FastAPI / MCP
+                Agentic AI</strong> systems.
+            </p>
+
+            <div class="linkedin-reasons">
+              <div class="linkedin-reason-item">
+                <div class="linkedin-reason-icon">🚀</div>
+                <div>
+                  <h4>Backend &amp; Full-Stack Roles</h4>
+                  <p>5.7+ years shipping production Laravel, CodeIgniter, Symfony, React.js, and Node.js systems.</p>
+                </div>
+              </div>
+
+              <div class="linkedin-reason-item">
+                <div class="linkedin-reason-icon">🤖</div>
+                <div>
+                  <h4>Agentic AI &amp; MCP Automation</h4>
+                  <p>Lead Developer on Asset IT Support Agent (MCP + FastAPI + M365) and Atlassian Rovo AI pipelines.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div style="margin-top: 2rem; display: flex; flex-wrap: wrap; gap: 0.85rem;">
+              <a href="https://www.linkedin.com/in/santosh-jaiswal-23512b185/" target="_blank" rel="noopener noreferrer"
+                class="btn-linkedin" id="connectLinkedInBtn">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                </svg>
+                <span>Connect with Santosh</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+              </a>
+              <a href="https://github.com/santoshjai678-stack" target="_blank" rel="noopener noreferrer"
+                class="btn btn-secondary">
+                <span>GitHub (@santoshjai678-stack) ↗</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column: Interactive Profile Preview Card -->
+          <div>
+            <div class="linkedin-profile-card">
+              <div class="linkedin-card-cover"></div>
+              <div class="linkedin-card-body">
+                <div class="linkedin-avatar-wrapper">
+                  <div class="linkedin-avatar">
+                    <img src="assets/images/santosh-avatar.png" alt="Santosh Jaiswal"
+                      style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%;">
+                  </div>
+                  <div class="linkedin-verified-badge" title="Verified Profile">✔</div>
+                </div>
+
+                <div class="linkedin-card-info">
+                  <h3 class="linkedin-name">
+                    <span>Santosh Jaiswal</span>
+                    <span style="font-size: 0.8rem; font-weight: normal; color: var(--text-dim);">(He/Him)</span>
+                  </h3>
+                  <p class="linkedin-headline">
+                    Software Engineer at Quasar Digital Solutions | 5.7+ Years in PHP, Laravel &amp; React.js | Lead
+                    Developer: FastAPI, MCP &amp; Atlassian Rovo AI Agents
+                  </p>
+                  <p class="linkedin-location">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                      <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                    <span>Bhopal, Madhya Pradesh, India</span>
+                  </p>
+                  <p class="linkedin-connections">GitHub: santoshjai678-stack • Open to Connect</p>
+
+                  <div class="linkedin-actions">
+                    <a href="https://www.linkedin.com/in/santosh-jaiswal-23512b185/" target="_blank"
+                      rel="noopener noreferrer" class="btn btn-primary"
+                      style="padding: 0.6rem 1.25rem; font-size: 0.875rem;">
+                      <span>View LinkedIn</span>
+                    </a>
+                    <a href="https://github.com/santoshjai678-stack" target="_blank" rel="noopener noreferrer"
+                      class="btn btn-secondary" style="padding: 0.6rem 1.25rem; font-size: 0.875rem;">
+                      <span>View GitHub</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications & Key Highlights Section -->
+  <section id="certifications" class="section" style="background: rgba(17, 24, 39, 0.45);">
+    <div class="container">
+      <div class="section-header center">
+        <span class="section-tag">Verified Credentials</span>
+        <h2 class="section-title">Certifications &amp; Career Highlights</h2>
+        <p class="section-subtitle">
+          Continuous upskilling across PHP, JavaScript MERN stacks, Git workflows, and Python foundations alongside
+          production leadership.
+        </p>
+      </div>
+
+      <!-- Trust Metrics Bar -->
+      <div class="trust-stats-bar">
+        <div class="trust-stat-item">
+          <div class="trust-stat-num">
+            <span>5.7+</span>
+            <span style="color: var(--accent-cyan); font-size: 1.1rem;">Yrs</span>
+          </div>
+          <div class="trust-stat-label">Backend &amp; Full-Stack Experience</div>
+        </div>
+        <div class="trust-stat-item">
+          <div class="trust-stat-num">
+            <span>57K+</span>
+          </div>
+          <div class="trust-stat-label">Active Users on MappCall</div>
+        </div>
+        <div class="trust-stat-item">
+          <div class="trust-stat-num">
+            <span>100K+</span>
+          </div>
+          <div class="trust-stat-label">CRM Leads on Trechto</div>
+        </div>
+        <div class="trust-stat-item">
+          <div class="trust-stat-num">
+            <span>6</span>
+          </div>
+          <div class="trust-stat-label">Completed Certifications</div>
+        </div>
+      </div>
+
+      <!-- Certifications Grid -->
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div>
+            <div class="testimonial-top">
+              <div class="testimonial-stars">🐘 PHP &amp; Full-Stack</div>
+              <span class="testimonial-badge">Great Learning</span>
+            </div>
+            <p class="testimonial-quote">
+              Completed foundational and full-stack certifications covering <strong>PHP for Beginners</strong>,
+              <strong>React.js</strong>, and <strong>Node.js</strong>—bridging server-side PHP engineering with modern
+              JavaScript frontends and APIs.
+            </p>
+          </div>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar" style="background: linear-gradient(135deg, #38bdf8 0%, #6366f1 100%);">
+              <span>GL</span>
+            </div>
+            <div class="testimonial-info">
+              <h4>Great Learning</h4>
+              <p>PHP • React.js • Node.js</p>
+              <div class="testimonial-project-tag">3 Verified Certifications</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div>
+            <div class="testimonial-top">
+              <div class="testimonial-stars">🌿 Git &amp; MERN</div>
+              <span class="testimonial-badge">Simplilearn</span>
+            </div>
+            <p class="testimonial-quote">
+              Completed <strong>GIT</strong> version control and <strong>Introduction to MERN Stack</strong>
+              certifications, strengthening collaborative branching workflows, MongoDB, Express.js, React.js, and
+              Node.js skills.
+            </p>
+          </div>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar" style="background: linear-gradient(135deg, #10b981 0%, #059669 100%);">
+              <span>SL</span>
+            </div>
+            <div class="testimonial-info">
+              <h4>Simplilearn</h4>
+              <p>GIT • Introduction to MERN Stack</p>
+              <div class="testimonial-project-tag">2 Verified Certifications</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div>
+            <div class="testimonial-top">
+              <div class="testimonial-stars">🐍 Python &amp; AI</div>
+              <span class="testimonial-badge">Open Weaver</span>
+            </div>
+            <p class="testimonial-quote">
+              Completed <strong>Basics of Python Programming</strong> with Open Weaver and applied Python in production
+              with <strong>FastAPI, Microsoft Graph API, MCP, Docker &amp; AWS</strong> for the Asset IT Support Agent.
+            </p>
+          </div>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar" style="background: linear-gradient(135deg, #a855f7 0%, #ec4899 100%);">
+              <span>OW</span>
+            </div>
+            <div class="testimonial-info">
+              <h4>Open Weaver</h4>
+              <p>Basics of Python Programming</p>
+              <div class="testimonial-project-tag">Python Foundation • AI &amp; MCP</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div>
+            <div class="testimonial-top">
+              <div class="testimonial-stars">👥 Leadership</div>
+              <span class="testimonial-badge">Lead Developer</span>
+            </div>
+            <p class="testimonial-quote">
+              Led a <strong>five-member engineering team</strong> at Infocentroid and served as <strong>Lead
+                Developer</strong> on Asset IT Support Agent, MappCall (57K users), Digifen, and Subsidize Product
+              Management.
+            </p>
+          </div>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar" style="background: linear-gradient(135deg, #fbbf24 0%, #d97706 100%);">
+              <span>SJ</span>
+            </div>
+            <div class="testimonial-info">
+              <h4>Team &amp; Technical Delivery</h4>
+              <p>Languages: Hindi (Native), English (Professional)</p>
+              <div class="testimonial-project-tag">5.7+ Years • End-to-End Ownership</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-header center">
+        <span class="section-tag">Get in Touch</span>
+        <h2 class="section-title">Let's Connect &amp; Collaborate</h2>
+        <p class="section-subtitle">For backend engineering roles, Agentic AI / MCP automation, full-stack projects, or
+          technical conversations.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-cards-grid">
+          <!-- Email -->
+          <a href="mailto:santosh.jai678@gmail.com" class="contact-card" id="contactEmailCard">
+            <div class="contact-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+            </div>
+            <div class="contact-details">
+              <h4>Email</h4>
+              <p>santosh.jai678@gmail.com</p>
+            </div>
+          </a>
+
+          <!-- Phone / WhatsApp -->
+          <a href="https://wa.me/918085809137" target="_blank" rel="noopener noreferrer" class="contact-card"
+            id="contactPhoneCard">
+            <div class="contact-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                </path>
+              </svg>
+            </div>
+            <div class="contact-details">
+              <h4>Phone &amp; WhatsApp</h4>
+              <p>+91 80858 09137 / +91 91440 37047</p>
+            </div>
+          </a>
+
+          <!-- Location -->
+          <div class="contact-card" id="contactLocationCard">
+            <div class="contact-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+            </div>
+            <div class="contact-details">
+              <h4>Location</h4>
+              <p>Bhopal, Madhya Pradesh, India</p>
+            </div>
+          </div>
+
+          <!-- GitHub Profile -->
+          <a href="https://github.com/santoshjai678-stack" target="_blank" rel="noopener noreferrer"
+            class="contact-card" id="contactGitHubCard"
+            style="border-color: rgba(16, 185, 129, 0.3); background: rgba(16, 185, 129, 0.05);">
+            <div class="contact-icon" style="background: rgba(16, 185, 129, 0.15); color: #34d399;">
+              <span class="pulse-dot"></span>
+            </div>
+            <div class="contact-details">
+              <h4 style="color: #34d399;">GitHub &amp; Open Source</h4>
+              <p style="color: #d1fae5;">github.com/santoshjai678-stack ↗</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-socials">
+        <a href="https://github.com/santoshjai678-stack" class="social-icon" aria-label="GitHub" target="_blank"
+          rel="noopener noreferrer">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path
+              d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+            </path>
+          </svg>
+        </a>
+        <a href="https://www.linkedin.com/in/santosh-jaiswal-23512b185/" class="social-icon" aria-label="LinkedIn"
+          target="_blank" rel="noopener noreferrer">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+            <rect x="2" y="9" width="4" height="12"></rect>
+            <circle cx="4" cy="4" r="2"></circle>
+          </svg>
+        </a>
+        <a href="mailto:santosh.jai678@gmail.com" class="social-icon" aria-label="Email">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+            <polyline points="22,6 12,13 2,6"></polyline>
+          </svg>
+        </a>
+      </div>
+      <p>&copy; <span id="currentYear"></span> Santosh Jaiswal. Full-Stack PHP, Laravel &amp; Agentic AI Developer.
+        Bhopal, Madhya Pradesh, India.</p>
+    </div>
+  </footer>
+
+  <!-- Main JavaScript File -->
+  <script src="assets/js/main.js"></script>
 </body>
+
 </html>
