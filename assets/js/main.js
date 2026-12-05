@@ -8,7 +8,7 @@ document.addEventListener('DOMContentLoaded', () => {
       navLinks.classList.toggle('active');
       const isOpen = navLinks.classList.contains('active');
       navToggle.setAttribute('aria-expanded', isOpen);
-      navToggle.innerHTML = isOpen 
+      navToggle.innerHTML = isOpen
         ? '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>'
         : '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>';
     });
@@ -55,6 +55,54 @@ document.addEventListener('DOMContentLoaded', () => {
   if (yearElement) {
     yearElement.textContent = new Date().getFullYear();
   }
+
+  // Auto-Calculate Working Experience (ignores short transitions < 6 months per industry standard)
+  const updateExperienceYears = () => {
+    const now = new Date();
+    const toMonthIndex = (year, month) => year * 12 + month;
+    const MIN_GAP_MONTHS = 6; // Only gaps of 6+ months are excluded from total experience
+
+    const jobs = [
+      { start: toMonthIndex(2021, 0), end: toMonthIndex(2022, 5) },                     // Jan 2021 – Jun 2022 (Infocentroid)
+      { start: toMonthIndex(2022, 5), end: toMonthIndex(2025, 9) },                     // Jun 2022 – Oct 2025 (EncureIT)
+      { start: toMonthIndex(2025, 11), end: toMonthIndex(now.getFullYear(), now.getMonth()) } // Dec 2025 – Present (Quasar)
+    ];
+
+    const merged = [{ ...jobs[0] }];
+    for (let i = 1; i < jobs.length; i++) {
+      const current = jobs[i];
+      const last = merged[merged.length - 1];
+      const gapMonths = Math.max(0, current.start - last.end - 1);
+
+      if (current.start <= last.end + 1 || gapMonths < MIN_GAP_MONTHS) {
+        last.end = Math.max(last.end, current.end);
+      } else {
+        merged.push({ ...current });
+      }
+    }
+
+    const totalMonths = merged.reduce((sum, span) => sum + (span.end - span.start + 1), 0);
+    const decimalYears = (totalMonths / 12).toFixed(1);
+    const wholeYears = Math.floor(totalMonths / 12);
+    const remainingMonths = totalMonths % 12;
+    const fullLabel = `${wholeYears} yrs ${remainingMonths} mos`;
+
+    document.querySelectorAll('.js-exp-years').forEach(el => {
+      el.textContent = `${decimalYears}+`;
+      el.title = fullLabel;
+    });
+
+    document.querySelectorAll('.js-exp-number').forEach(el => {
+      el.textContent = decimalYears;
+      el.title = fullLabel;
+    });
+
+    if (document.title) {
+      document.title = document.title.replace(/\d+(\.\d+)?\+?\s*Yrs/i, `${decimalYears}+ Yrs`);
+    }
+  };
+
+  updateExperienceYears();
 
   // Contact Form Feedback Handler (Safely scoped)
   const contactForm = document.getElementById('contactForm');
@@ -137,7 +185,7 @@ document.addEventListener('DOMContentLoaded', () => {
     terminalTabs.forEach(tab => {
       tab.addEventListener('click', () => {
         const tabTarget = tab.getAttribute('data-tab');
-        
+
         terminalTabs.forEach(t => t.classList.remove('active'));
         terminalPanes.forEach(p => p.classList.remove('active'));
 

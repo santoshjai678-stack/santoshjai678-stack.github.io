@@ -146,6 +146,6 @@
   <!-- Experience Badge on Bottom Left -->
   <g transform="translate(18, 305)">
     <rect x="0" y="0" width="112" height="34" rx="17" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5" filter="url(#sjSoftShadow)"/>
-    <text x="15" y="21" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" fill="#38bdf8" letter-spacing="0.5">5.7+ YRS EXP</text>
+    <text x="19" y="21" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" fill="#38bdf8" letter-spacing="0.5">5+ YRS EXP</text>
   </g>
 </svg>
