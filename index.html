@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Santosh Jaiswal — PHP Backend and Full-Stack Developer specializing in Laravel, CodeIgniter, REST APIs and scalable applications." />
+  <title>Santosh Jaiswal | PHP Backend & Full-Stack Developer</title>
+  <style>
+    :root {
+      --bg: #0b1120;
+      --surface: #111b2e;
+      --surface-2: #162238;
+      --text: #e8eef9;
+      --muted: #a8b5ca;
+      --line: rgba(174, 194, 224, .16);
+      --accent: #72a7ff;
+      --accent-2: #72e0c0;
+      --max: 1100px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; background: radial-gradient(circle at 80% 0%, #172b4c 0, transparent 35%), var(--bg);
+      color: var(--text); font: 16px/1.65 Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { width: min(calc(100% - 40px), var(--max)); margin: auto; }
+    header {
+      position: sticky; top: 0; z-index: 5; backdrop-filter: blur(16px);
+      background: rgba(11,17,32,.82); border-bottom: 1px solid var(--line);
+    }
+    nav { min-height: 68px; display:flex; align-items:center; justify-content:space-between; gap:20px; }
+    .brand { color: var(--text); font-weight: 800; letter-spacing: .2px; }
+    .navlinks { display:flex; flex-wrap:wrap; gap:20px; font-size: .92rem; }
+    .navlinks a { color: var(--muted); }
+    .hero { padding: 92px 0 70px; display:grid; grid-template-columns: 1.4fr .8fr; gap:44px; align-items:center; }
+    .eyebrow { color: var(--accent-2); font-weight:700; letter-spacing: .12em; text-transform:uppercase; font-size:.78rem; }
+    h1 { font-size: clamp(2.5rem, 6vw, 4.8rem); line-height:1.05; letter-spacing:-.055em; margin:16px 0 20px; }
+    .lead { color: var(--muted); font-size:1.12rem; max-width:690px; }
+    .actions { display:flex; gap:12px; flex-wrap:wrap; margin-top:28px; }
+    .btn { display:inline-flex; padding:11px 17px; border-radius:10px; border:1px solid var(--line); font-weight:700; }
+    .btn.primary { background:var(--accent); color:#081326; border-color:var(--accent); }
+    .profile-card { background:linear-gradient(145deg, rgba(114,167,255,.16), rgba(114,224,192,.07)); border:1px solid var(--line); border-radius:22px; padding:28px; }
+    .profile-mark { width:78px; height:78px; display:grid; place-items:center; border-radius:20px; background:var(--surface-2); color:var(--accent-2); font-size:1.7rem; font-weight:900; }
+    .profile-card h2 { margin:18px 0 5px; font-size:1.35rem; }
+    .profile-card p { color:var(--muted); margin:0; }
+    .quick { display:grid; grid-template-columns:repeat(2,1fr); gap:12px; margin-top:22px; }
+    .quick div { padding:13px; border:1px solid var(--line); border-radius:12px; background:rgba(10,17,31,.35); }
+    .quick strong { display:block; font-size:1.25rem; }
+    .quick span { color:var(--muted); font-size:.82rem; }
+    section { padding:55px 0; border-top:1px solid var(--line); }
+    .section-head { margin-bottom:26px; }
+    .section-head p { color:var(--muted); margin:4px 0 0; }
+    h2 { font-size:clamp(1.7rem,3vw,2.25rem); letter-spacing:-.03em; margin:0; }
+    h3 { margin:0 0 7px; }
+    .grid { display:grid; grid-template-columns:repeat(2,1fr); gap:16px; }
+    .card { background:var(--surface); border:1px solid var(--line); border-radius:16px; padding:22px; }
+    .card p { color:var(--muted); margin:7px 0 0; }
+    .tags { display:flex; flex-wrap:wrap; gap:8px; margin-top:15px; }
+    .tag { color:#cfe0ff; background:rgba(114,167,255,.10); border:1px solid rgba(114,167,255,.20); border-radius:999px; padding:4px 10px; font-size:.8rem; }
+    .timeline { display:grid; gap:14px; }
+    .job { display:grid; grid-template-columns:190px 1fr; gap:20px; }
+    .date { color:var(--accent-2); font-weight:700; font-size:.9rem; }
+    .job p, li { color:var(--muted); }
+    ul { padding-left:20px; margin:10px 0 0; }
+    .project-meta { color:var(--accent-2); font-size:.85rem; font-weight:700; }
+    .contact { display:flex; flex-wrap:wrap; gap:12px; margin-top:18px; }
+    footer { padding:28px 0 42px; color:var(--muted); font-size:.9rem; }
+    @media (max-width:760px) {
+      .hero { grid-template-columns:1fr; padding-top:60px; }
+      .grid { grid-template-columns:1fr; }
+      .job { grid-template-columns:1fr; gap:4px; }
+      .navlinks { gap:11px; font-size:.82rem; }
+      .wrap { width:min(calc(100% - 28px), var(--max)); }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <nav class="wrap">
+    <a class="brand" href="#home">Santosh Jaiswal</a>
+    <div class="navlinks">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <div class="wrap hero" id="home">
+    <div>
+      <div class="eyebrow">PHP Backend & Full-Stack Developer</div>
+      <h1>Building reliable products, APIs & backend systems.</h1>
+      <p class="lead">I'm Santosh Jaiswal, a backend-focused Full-Stack Developer with approximately 5.7 years of professional experience building web applications, REST APIs, admin dashboards and service platforms using PHP technologies and modern JavaScript tools.</p>
+      <div class="actions">
+        <a class="btn primary" href="#projects">Explore projects</a>
+        <a class="btn" href="https://github.com/santoshjai678-stack" target="_blank" rel="noreferrer">GitHub profile ↗</a>
+        <a class="btn" href="https://www.linkedin.com/in/santosh-jaiswal-23512b185/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+      </div>
+    </div>
+    <aside class="profile-card">
+      <div class="profile-mark">SJ</div>
+      <h2>Santosh Jaiswal</h2>
+      <p>Backend-focused Full-Stack Developer</p>
+      <div class="quick">
+        <div><strong>5.7+</strong><span>Years experience</span></div>
+        <div><strong>PHP</strong><span>Core specialization</span></div>
+        <div><strong>REST</strong><span>API development</span></div>
+        <div><strong>AI</strong><span>Currently learning</span></div>
+      </div>
+    </aside>
+  </div>
+
+  <section id="about"><div class="wrap">
+    <div class="section-head"><h2>About me</h2><p>A practical, backend-first approach to building production software.</p></div>
+    <div class="card">
+      <p>I specialize in PHP development with Laravel, CodeIgniter and Symfony, alongside experience with React.js and Node.js. My work includes role-based platforms, payment integrations, geolocation features, real-time functionality, reporting and database optimization.</p>
+      <p>I've contributed to CRM, LMS, POS, e-commerce, taxi, service-providing and event-management products. I'm also expanding my skills in Python, FastAPI, Generative AI, RAG and Agentic AI.</p>
+    </div>
+  </div></section>
+
+  <section id="skills"><div class="wrap">
+    <div class="section-head"><h2>Technical skills</h2><p>Technologies and tools used across my development work.</p></div>
+    <div class="grid">
+      <div class="card"><h3>Backend & languages</h3><div class="tags"><span class="tag">PHP</span><span class="tag">Laravel</span><span class="tag">CodeIgniter 3</span><span class="tag">Symfony</span><span class="tag">Node.js</span><span class="tag">Express.js</span><span class="tag">JavaScript</span><span class="tag">Python</span></div></div>
+      <div class="card"><h3>Frontend</h3><div class="tags"><span class="tag">React.js</span><span class="tag">HTML5</span><span class="tag">CSS3</span></div></div>
+      <div class="card"><h3>Databases</h3><div class="tags"><span class="tag">MySQL</span><span class="tag">MongoDB</span><span class="tag">PostgreSQL</span></div></div>
+      <div class="card"><h3>APIs & integrations</h3><div class="tags"><span class="tag">REST APIs</span><span class="tag">JWT</span><span class="tag">Laravel Passport</span><span class="tag">Stripe</span><span class="tag">Firebase</span><span class="tag">Twilio</span><span class="tag">Google Maps API</span><span class="tag">WhatsApp API</span></div></div>
+      <div class="card"><h3>Tools & infrastructure</h3><div class="tags"><span class="tag">Git</span><span class="tag">Composer</span><span class="tag">AWS S3</span><span class="tag">Cron Jobs</span><span class="tag">WebSockets</span></div></div>
+      <div class="card"><h3>Currently learning</h3><div class="tags"><span class="tag">FastAPI</span><span class="tag">LLM integration</span><span class="tag">RAG</span><span class="tag">LangChain</span><span class="tag">LangGraph</span><span class="tag">Agentic AI</span></div></div>
+    </div>
+  </div></section>
+
+  <section id="experience"><div class="wrap">
+    <div class="section-head"><h2>Professional experience</h2><p>Selected roles from my professional journey.</p></div>
+    <div class="timeline">
+      <article class="card job"><div class="date">Dec 2025 – Present</div><div><h3>Software Engineer · Quasar Digital Solutions Pvt. Ltd.</h3><p>Building backend modules and admin dashboards using Laravel, CodeIgniter and Core PHP. Worked on subscription functionality with recurring Stripe billing and reporting modules.</p></div></article>
+      <article class="card job"><div class="date">Jun 2022 – Oct 2025</div><div><h3>Associate Application Developer · EncureIT Systems Pvt. Ltd.</h3><p>Developed and maintained Laravel and CodeIgniter applications, REST APIs, authentication, role-based panels and third-party integrations. Worked on service and taxi platforms, scheduled tasks and reporting.</p></div></article>
+      <article class="card job"><div class="date">Jan 2021 – Jun 2022</div><div><h3>Junior PHP Developer · Infocentroid Software Solution</h3><p>Developed backend modules and admin dashboards, contributed to e-commerce and POS features, and led a five-member team on selected projects.</p></div></article>
+    </div>
+  </div></section>
+
+  <section id="projects"><div class="wrap">
+    <div class="section-head"><h2>Selected projects</h2><p>A selection of platforms and modules I've contributed to.</p></div>
+    <div class="grid">
+      <article class="card"><div class="project-meta">Service platform · Lead Developer</div><h3>MappCall</h3><p>Production CodeIgniter platform with 57,000 active users, covering product and service management, inquiries, e-commerce and job workflows.</p><div class="tags"><span class="tag">CodeIgniter 3</span><span class="tag">MySQL</span><span class="tag">REST APIs</span><span class="tag">Integrations</span></div></article>
+      <article class="card"><div class="project-meta">CRM & LMS · Backend Developer</div><h3>Trechto</h3><p>CRM and learning platform with role-based dashboards, lead management, Facebook Lead Ads integration, online examinations, fee management and placement workflows.</p><div class="tags"><span class="tag">CodeIgniter 3</span><span class="tag">REST APIs</span><span class="tag">AWS S3</span></div></article>
+      <article class="card"><div class="project-meta">Child activity platform · Teammate Developer</div><h3>HappyFeet</h3><p>Developed backend modules and reporting for attendance, gear management, payment transactions and subscription analytics; integrated recurring Stripe subscriptions.</p><div class="tags"><span class="tag">Core PHP</span><span class="tag">MySQL</span><span class="tag">Stripe</span></div></article>
+      <article class="card"><div class="project-meta">Service & job platform · Lead Developer</div><h3>Digifen</h3><p>Built admin, recruiter and candidate panels with subscription tiers, real-time chat and secure APIs.</p><div class="tags"><span class="tag">Laravel</span><span class="tag">React.js</span><span class="tag">WebSockets</span><span class="tag">JWT</span></div></article>
+      <article class="card"><div class="project-meta">POS system · Backend Developer</div><h3>Farm Hygiene</h3><p>Developed admin panel, product management, POS billing, inventory synchronization and compliance reporting for a POS-mobile system.</p><div class="tags"><span class="tag">Laravel 12</span><span class="tag">REST APIs</span></div></article>
+      <article class="card"><div class="project-meta">Event management · Backend Developer</div><h3>Comeet</h3><p>Developed admin interfaces and APIs supporting ticketing, venue mapping, SMS and Google Sign-In integrations.</p><div class="tags"><span class="tag">Laravel 11</span><span class="tag">Google Maps</span><span class="tag">Twilio</span></div></article>
+    </div>
+  </div></section>
+
+  <section id="contact"><div class="wrap">
+    <div class="section-head"><h2>Let's connect</h2><p>For professional conversations and collaboration.</p></div>
+    <div class="card">
+      <p>Feel free to connect through GitHub or LinkedIn.</p>
+      <div class="contact">
+        <a class="btn primary" href="https://github.com/santoshjai678-stack" target="_blank" rel="noreferrer">GitHub ↗</a>
+        <a class="btn" href="https://www.linkedin.com/in/santosh-jaiswal-23512b185/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+        <a class="btn" href="mailto:santosh.jai678@gmail.com">Email ↗</a>
+      </div>
+    </div>
+  </div></section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> Santosh Jaiswal. Built with HTML & CSS.</div></footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
