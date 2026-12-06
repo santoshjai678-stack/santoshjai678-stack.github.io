@@ -39,7 +39,7 @@ santoshjai678-stack.github.io/
     ├── js/
     │   └── main.js                                 # Auto-calculated experience, filters, terminal & nav
     ├── docs/
-    │   ├── Santosh_Jaiswal_Ats_Resume_sep_2026.pdf # Linked downloadable resume
+    │   ├── Santosh_Jaiswal_Ats_Resume_DEC_2026.pdf # Linked downloadable resume
     │   └── Santosh_Jaiswal_CV.pdf
     └── images/
         ├── santosh-avatar.svg                      # Custom vector avatar
