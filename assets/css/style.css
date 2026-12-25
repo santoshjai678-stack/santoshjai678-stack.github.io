@@ -35,6 +35,7 @@
 html {
   scroll-behavior: smooth;
   color-scheme: dark;
+  overflow-x: clip;
 }
 
 body {
@@ -43,6 +44,7 @@ body {
   color: var(--text-main);
   line-height: 1.6;
   overflow-x: hidden;
+  overflow-x: clip;
   position: relative;
 }
 
@@ -625,7 +627,7 @@ section {
 /* Tech Stack & Skills */
 .skills-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
   gap: 1.75rem;
 }
 
@@ -789,7 +791,7 @@ section {
 /* Featured Projects */
 .projects-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
   gap: 2rem;
 }
 
@@ -879,7 +881,7 @@ section {
 
 .architecture-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
   gap: 2rem;
   margin-top: 2rem;
 }
@@ -918,7 +920,7 @@ section {
 
 .contact-cards-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
   gap: 1.5rem;
 }
 
@@ -1091,12 +1093,26 @@ section {
     font-size: 1.15rem;
     flex-wrap: wrap;
     white-space: normal;
-    min-height: 3.2rem;
+    min-height: 2.8rem;
+  }
+
+  #typewriterText {
+    white-space: normal;
+    word-break: break-word;
   }
 
   .hero-stats {
-    grid-template-columns: 1fr;
-    gap: 1rem;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.75rem;
+    padding-top: 1.5rem;
+  }
+
+  .stat-item h3 {
+    font-size: 1.45rem;
+  }
+
+  .stat-item p {
+    font-size: 0.72rem;
   }
 
   .about-highlights {
@@ -1107,7 +1123,8 @@ section {
     flex-direction: column;
   }
 
-  .btn {
+  .hero-actions .btn,
+  .hero-actions .btn-linkedin {
     width: 100%;
   }
 }
@@ -1162,7 +1179,7 @@ section {
 /* Education Cards & Grid */
 .education-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
   gap: 2rem;
 }
 
@@ -1514,7 +1531,7 @@ section {
 
 .ai-subcat-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
   gap: 1.75rem;
 }
 
@@ -1707,7 +1724,7 @@ section {
 /* Pipeline Impact Metrics Strip */
 .pipeline-metrics-strip {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
   gap: 1.25rem;
   margin: 2.25rem 0;
 }
@@ -1751,7 +1768,7 @@ section {
 /* 3 Individual Agent Deep Dive Cards */
 .agents-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
   gap: 1.75rem;
   margin-top: 2rem;
 }
@@ -1833,7 +1850,7 @@ section {
 /* Testimonials Section */
 .testimonials-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
   gap: 1.75rem;
   margin-top: 2.5rem;
 }
@@ -1957,7 +1974,7 @@ section {
 
 .trust-stats-bar {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr));
   gap: 1.25rem;
   background: rgba(17, 24, 39, 0.6);
   border: 1px solid var(--border-color);
@@ -2506,5 +2523,341 @@ body::before {
   gap: 0.35rem;
   font-size: 0.775rem;
   color: var(--text-dim);
+}
+
+/* ========================================================
+   MOBILE & SMALL-SCREEN RESPONSIVE SAFEGUARDS
+   ======================================================== */
+
+/* Prevent long text, URLs, or code spans from forcing grid/flex overflow */
+.hero-grid > *,
+.bento-grid > *,
+.skills-grid > *,
+.projects-grid > *,
+.education-grid > *,
+.agents-grid > *,
+.ai-subcat-grid > *,
+.testimonials-grid > *,
+.architecture-grid > *,
+.contact-cards-grid > *,
+.linkedin-showcase-grid > *,
+.contact-details,
+.testimonial-info,
+.hero-profile-meta {
+  min-width: 0;
+}
+
+.contact-details p,
+.project-desc,
+.timeline-desc,
+.education-institution,
+.linkedin-headline,
+.project-desc code {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.terminal-body {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Projects page helpers (replaces rigid inline desktop-only widths) */
+.projects-page-hero {
+  padding-top: 8rem;
+  padding-bottom: 2rem;
+}
+
+.projects-saved-badge {
+  background: rgba(16, 185, 129, 0.1);
+  border: 1px solid rgba(16, 185, 129, 0.3);
+  padding: 0.75rem 1.25rem;
+  border-radius: 12px;
+  text-align: right;
+}
+
+.projects-cta-banner {
+  margin-top: 4rem;
+  text-align: center;
+  background: rgba(17, 24, 39, 0.7);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  padding: clamp(1.5rem, 4vw, 3rem) clamp(1rem, 3vw, 2rem);
+}
+
+.pipeline-flow-compact {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.pipeline-flow-compact-step {
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  flex: 1;
+  min-width: 140px;
+  text-align: center;
+}
+
+.pipeline-flow-compact-arrow {
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.projects-agents-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  gap: 1.25rem;
+  margin-bottom: 2rem;
+}
+
+@media (max-width: 1040px) {
+  .nav-links.active {
+    max-height: calc(100vh - 5.5rem);
+    overflow-y: auto;
+  }
+}
+
+@media (max-width: 768px) {
+  section {
+    padding: 3.75rem 0;
+  }
+
+  .section-header {
+    margin-bottom: 2.25rem;
+  }
+
+  .section-subtitle {
+    font-size: 0.98rem;
+  }
+
+  .hero-section {
+    min-height: auto;
+    padding: 6.25rem 0 3rem;
+  }
+
+  .projects-page-hero {
+    padding-top: 6.25rem;
+    padding-bottom: 1.5rem;
+  }
+
+  .terminal-header {
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    padding: 0.75rem 0.9rem;
+  }
+
+  .terminal-tabs {
+    order: 3;
+    width: 100%;
+    padding-top: 0.25rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.06);
+  }
+
+  .terminal-body {
+    padding: 1rem;
+    font-size: 0.78rem;
+    line-height: 1.55;
+  }
+
+  .pipeline-flow-compact {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .pipeline-flow-compact-step {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .pipeline-flow-compact-arrow {
+    align-self: center;
+    transform: rotate(90deg);
+  }
+
+  .projects-saved-badge {
+    text-align: left;
+  }
+
+  .skills-filter-bar {
+    gap: 0.45rem;
+    margin-bottom: 1.75rem;
+  }
+
+  .skills-filter-btn {
+    padding: 0.45rem 0.85rem;
+    font-size: 0.76rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .btn {
+    white-space: normal;
+    text-align: center;
+  }
+
+  .container {
+    padding: 0 1rem;
+  }
+
+  .header {
+    top: 0.65rem;
+  }
+
+  .nav-bar {
+    padding: 0.55rem 0.9rem;
+    gap: 0.5rem;
+  }
+
+  .logo {
+    font-size: 0.98rem;
+  }
+
+  .logo-avatar {
+    width: 28px;
+    height: 28px;
+    margin-right: 0.45rem;
+  }
+
+  .nav-btn {
+    padding: 0.45rem 0.9rem;
+    font-size: 0.8rem;
+  }
+
+  .hero-profile-pill {
+    width: 100%;
+    border-radius: 16px;
+    padding: 0.6rem 0.85rem;
+  }
+
+  .hero-desc {
+    font-size: 0.98rem;
+    margin-bottom: 1.6rem;
+  }
+
+  .card,
+  .bento-card,
+  .education-card,
+  .agent-card,
+  .testimonial-card,
+  .ai-subcat-card {
+    padding: 1.25rem;
+  }
+
+  .pipeline-showcase-box,
+  .ai-systems-box,
+  .linkedin-showcase-box,
+  .architecture-box {
+    padding: 1.4rem 1.1rem;
+    border-radius: 16px;
+  }
+
+  .pipeline-flow-container {
+    padding: 1.1rem;
+    margin: 1.5rem 0;
+  }
+
+  .pipeline-quote-banner {
+    padding: 1rem 1.1rem;
+    font-size: 0.95rem;
+  }
+
+  .timeline {
+    padding-left: 1.35rem;
+  }
+
+  .timeline-dot {
+    left: -1.35rem;
+  }
+
+  .timeline-card {
+    padding: 1.25rem;
+  }
+
+  .project-img-overlay {
+    padding: 0.6rem 0.7rem;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+  }
+
+  .linkedin-actions .btn,
+  .linkedin-showcase-box .btn-linkedin,
+  .linkedin-showcase-box .btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .bento-architect-header {
+    gap: 0.85rem;
+  }
+
+  .bento-avatar-img {
+    width: 54px;
+    height: 54px;
+  }
+
+  .bento-stat-grid {
+    gap: 0.75rem;
+  }
+
+  .bento-stat-box {
+    padding: 0.95rem;
+  }
+
+  .bento-stat-num {
+    font-size: 1.65rem;
+  }
+
+  .linkedin-card-cover {
+    height: 74px;
+  }
+
+  .linkedin-card-body {
+    padding: 1.25rem;
+  }
+
+  .linkedin-avatar-wrapper {
+    top: -36px;
+    left: 1.25rem;
+  }
+
+  .linkedin-avatar {
+    width: 68px;
+    height: 68px;
+  }
+
+  .contact-card {
+    padding: 1rem;
+    gap: 0.9rem;
+  }
+
+  .trust-stats-bar {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding: 1rem;
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 360px) {
+  .hero-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .bento-stat-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .logo span {
+    font-size: 0.9rem;
+  }
+
+  .nav-btn {
+    padding: 0.4rem 0.7rem;
+    font-size: 0.75rem;
+  }
 }
 
